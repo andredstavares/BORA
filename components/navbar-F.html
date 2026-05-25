@@ -8,6 +8,167 @@
     <link rel="stylesheet" href="../assets/css/F.css">
 
     <title>Document</title>
+
+    <style>
+        body {
+            margin: 0;
+        }
+
+        .nav-link {
+            color: #FFEECC;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 6px;
+            text-decoration-color: #FFEECC;
+            color: #FFEECC;
+        }
+
+        .navbar {
+            min-height: 40px;
+            display: flex;
+            align-items: center;
+        }
+
+        .menu-button img {
+            display: block;
+        }
+
+        .menu-button:focus {
+            outline: none;
+            box-shadow: none;
+        }
+
+        .bag-icon {
+            transform: translateY(-2px);
+        }
+
+        .bora_icon {
+            transform: translateY(-2px);
+        }
+
+        /* OFFCANVAS */
+
+        .menu-offcanvas {
+            width: 275px;
+            background-color: #fff8ec;
+            border: none;
+        }
+
+        .menu-offcanvas .offcanvas-body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .menu-top-desktop {
+            height: 54px;
+            padding: 0 22px;
+        }
+
+        .menu-category {
+            color: #000;
+            font-size: 13px;
+            text-decoration: none;
+        }
+
+        .menu-category:hover {
+            color: #000;
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+
+        .menu-category.active {
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+
+        .menu-content {
+            padding: 36px 22px 0;
+        }
+
+        .menu-main-links,
+        .menu-product-links {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .menu-product-links {
+            margin-top: 34px;
+        }
+
+        .menu-content a {
+            color: #000;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .menu-content a:hover {
+            text-decoration: underline;
+        }
+
+        .menu-content .promotion-link {
+            color: red;
+        }
+
+        .menu-bottom-links {
+            margin-top: auto;
+            padding: 0 22px 34px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .menu-bottom-links a {
+            color: #000;
+            font-size: 11px;
+            text-decoration: none;
+        }
+
+        .menu-bottom-links a:hover {
+            text-decoration: underline;
+        }
+
+        .menu-bottom-links span {
+            display: inline-block;
+            width: 16px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 767.98px) {
+            .menu-offcanvas {
+                width: 100vw;
+                max-width: 100vw;
+                height: 100vh;
+            }
+
+            .mobile-nav-top {
+                height: 56px;
+                padding: 0 18px;
+            }
+
+            .mobile-logo img {
+                height: 22px;
+            }
+
+            .mobile-categories {
+                padding-top: 12px;
+                padding-bottom: 24px;
+            }
+
+            .menu-content {
+                padding: 20px 28px 0;
+            }
+
+            .menu-bottom-links {
+                padding: 0 28px 28px;
+            }
+        }
+    </style>
 </head>
 
 <body class="bg-dark">
@@ -16,6 +177,7 @@
         <nav class="navbar navbar-expand-md">
             <div class="container-fluid">
 
+                <!-- Botão que abre o menu -->
                 <button 
                     class="menu-button border-0 bg-transparent p-0" 
                     type="button"
@@ -27,6 +189,7 @@
                     <img src="../assets/images/icons/Menu Icon.svg" alt="Menu">
                 </button>
 
+                <!-- Links desktop -->
                 <div class="collapse navbar-collapse">
                     <ul class="navbar-nav">
                         <li class="nav-item">
@@ -43,12 +206,14 @@
                     </ul>
                 </div>
 
+                <!-- Logo centro -->
                 <div class="bora_icon navbar-brand position-absolute start-50 translate-middle-x">
                     <a class="navbar-brand" href="#">
                         <img src="../assets/images/icons/BORA icon.svg" alt="Logo">
                     </a>
                 </div>
 
+                <!-- Ícones direita -->
                 <div class="d-flex">
                     <a class="px-2" href="#">
                         <img src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
@@ -61,80 +226,127 @@
 
             </div>
         </nav>
-        <div 
-            class="offcanvas offcanvas-start" 
-            tabindex="-1" 
-            id="menuOffcanvas" 
-            aria-labelledby="menuOffcanvasLabel">
-            <div class="offcanvas-header">
-                <h5 class="offcanvas-title" id="menuOffcanvasLabel">Menu</h5>
-
-                <button 
-                    type="button" 
-                    class="btn-close" 
-                    data-bs-dismiss="offcanvas" 
-                    aria-label="Fechar"
-                ></button>
-            </div>
-
-            <div class="offcanvas-body">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">MULHER</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">HOMEM</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">CRIANÇA</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">NOVIDADES</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">PROMOÇÕES</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
     </header>
 
-    <!-- Offcanvas -->
+    <!-- MENU OFFCANVAS -->
     <div 
-        class="offcanvas offcanvas-start" 
+        class="offcanvas offcanvas-start menu-offcanvas" 
         tabindex="-1" 
-        id="menuOffcanvas" 
-        aria-labelledby="menuOffcanvasLabel"
+        id="menuOffcanvas"
     >
-        <div class="offcanvas-header">
-            <h5 class="offcanvas-title" id="menuOffcanvasLabel">Menu</h5>
 
-            <button 
-                type="button" 
-                class="btn-close" 
-                data-bs-dismiss="offcanvas" 
-                aria-label="Fechar"
-            ></button>
-        </div>
+        <div class="offcanvas-body p-0">
 
-        <div class="offcanvas-body">
-            <ul class="navbar-nav">
-                <li class="nav-item">
-                    <a class="nav-link" href="#">MULHER</a>
-                </li>
+            <!-- Topo desktop -->
+            <div class="menu-top-desktop d-none d-md-flex align-items-center">
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#">HOMEM</a>
-                </li>
+                <button 
+                    class="menu-button border-0 bg-transparent p-0 me-4" 
+                    type="button"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Fechar menu"
+                >
+                    <img src="../assets/images/icons/Menu Icon.svg" alt="Menu">
+                </button>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#">CRIANÇA</a>
-                </li>
-            </ul>
+                <nav class="d-flex gap-4">
+                    <a class="menu-category active" href="#">MULHER</a>
+                    <a class="menu-category" href="#">HOMEM</a>
+                    <a class="menu-category" href="#">CRIANÇA</a>
+                </nav>
+
+            </div>
+
+            <!-- Topo mobile -->
+            <div class="menu-top-mobile d-md-none">
+
+                <div class="mobile-nav-top position-relative d-flex align-items-center">
+
+                    <button 
+                        class="menu-button border-0 bg-transparent p-0" 
+                        type="button"
+                        data-bs-dismiss="offcanvas"
+                        aria-label="Fechar menu"
+                    >
+                        <img src="../assets/images/icons/Menu Icon.svg" alt="Menu">
+                    </button>
+
+                    <a class="mobile-logo position-absolute start-50 translate-middle-x" href="#">
+                        <img src="../assets/images/icons/BORA icon.svg" alt="Logo">
+                    </a>
+
+                    <div class="d-flex ms-auto">
+                        <a class="px-2" href="#">
+                            <img src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
+                        </a>
+
+                        <a class="px-2 bag-icon" href="#">
+                            <img src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
+                        </a>
+                    </div>
+
+                </div>
+
+                <nav class="mobile-categories d-flex justify-content-center gap-4">
+                    <a class="menu-category active" href="#">MULHER</a>
+                    <a class="menu-category" href="#">HOMEM</a>
+                    <a class="menu-category" href="#">CRIANÇA</a>
+                </nav>
+
+            </div>
+
+            <!-- Conteúdo do menu -->
+            <div class="menu-content">
+
+                <div class="menu-main-links">
+                    <a href="#">Novidades</a>
+                    <a class="promotion-link" href="#">Promoções</a>
+                    <a href="#">SEA BREEZE Coleção</a>
+                    <a href="#">Bestsellers</a>
+                </div>
+
+                <div class="menu-product-links">
+                    <a href="#">Roupa</a>
+                    <a href="#">Roupa Interior</a>
+                    <a href="#">Calçado</a>
+                    <a href="#">Acessórios</a>
+                </div>
+
+            </div>
+
+            <!-- Links de baixo -->
+            <div class="menu-bottom-links">
+                <a href="#">
+                    <span>♙</span>
+                    Login / Registar-me
+                </a>
+
+                <a href="#">
+                    <span>♡</span>
+                    Favoritos
+                </a>
+
+                <a href="#">
+                    <span>✉</span>
+                    Newsletter
+                </a>
+
+                <a href="#">
+                    <span>□</span>
+                    Contacte-nos
+                </a>
+
+                <a href="#">
+                    <span>☾</span>
+                    Tema: Claro
+                </a>
+
+                <a href="#">
+                    <span>◎</span>
+                    Idioma: Português
+                </a>
+            </div>
+
         </div>
     </div>
 
