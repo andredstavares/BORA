@@ -42,7 +42,6 @@
 .menu-button img {
     display: block;
 }
-
 .menu-button:focus {
     outline: none;
     box-shadow: none;
