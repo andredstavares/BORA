@@ -1,4 +1,6 @@
-.nav-link {color: #FFEECC;}
+.nav-link {
+    color: #FFEECC;
+}
 
 .nav-link:hover {
     text-decoration: underline;
@@ -14,6 +16,34 @@
     align-items: center;
 }
 
-.bag-icon {transform: translateY(-2px);}
+.bag-icon {
+    transform: translateY(-2px);
+}
 
-.navbar-brand {transform: translateY(-2px);}
+.navbar-brand {
+    transform: translateY(-2px);
+}
+
+.offcanvas {
+    width: 280px;
+}
+
+.offcanvas-body .nav-link {
+    color: #000;
+    font-size: 18px;
+    padding: 12px 0;
+    text-transform: uppercase;
+}
+
+.offcanvas-body .nav-link:hover {
+    text-decoration: underline;
+}
+
+.menu-button img {
+    display: block;
+}
+
+.menu-button:focus {
+    outline: none;
+    box-shadow: none;
+}
