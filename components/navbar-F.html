@@ -15,7 +15,11 @@
         <nav class="navbar navbar-expand-md">
             <div class="container-fluid">
 
-                <button class="menu-button border-0 bg-transparent p-0" type="button" >
+                <button class="menu-button border-0 bg-transparent p-0" type="button" 
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#menuOffcanvas"
+                    aria-controls="menuOffcanvas"
+                    aria-label="Abrir menu">
                     <img src="../assets/images/icons/Menu Icon.svg" alt="Logo" >
                 </button>
 
@@ -41,5 +45,45 @@
                 </div>
             </div>
         </nav>
+        <div 
+            class="offcanvas offcanvas-start" 
+            tabindex="-1" 
+            id="menuOffcanvas" 
+            aria-labelledby="menuOffcanvasLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="menuOffcanvasLabel">Menu</h5>
+
+                <button 
+                    type="button" 
+                    class="btn-close" 
+                    data-bs-dismiss="offcanvas" 
+                    aria-label="Fechar"
+                ></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">MULHER</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">HOMEM</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">CRIANÇA</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">NOVIDADES</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">PROMOÇÕES</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
     </header>
-</html>x
+</html>
