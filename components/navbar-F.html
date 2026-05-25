@@ -1,48 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="../bootstrap/bootstrap.css">
-
     <link rel="stylesheet" href="../assets/css/F.css">
 
     <title>Document</title>
 </head>
+
 <body class="bg-dark">
+
     <header>
         <nav class="navbar navbar-expand-md">
             <div class="container-fluid">
 
-                <button class="menu-button border-0 bg-transparent p-0" type="button" 
+                <button 
+                    class="menu-button border-0 bg-transparent p-0" 
+                    type="button"
                     data-bs-toggle="offcanvas"
                     data-bs-target="#menuOffcanvas"
                     aria-controls="menuOffcanvas"
-                    aria-label="Abrir menu">
-                    <img src="../assets/images/icons/Menu Icon.svg" alt="Logo" >
+                    aria-label="Abrir menu"
+                >
+                    <img src="../assets/images/icons/Menu Icon.svg" alt="Menu">
                 </button>
 
                 <div class="collapse navbar-collapse">
                     <ul class="navbar-nav">
                         <li class="nav-item">
-                        <a class="nav-link px-lg-3" href="#">MULHER</a></li>
+                            <a class="nav-link px-lg-3" href="#">MULHER</a>
+                        </li>
+
                         <li class="nav-item">
-                        <a class="nav-link px-lg-3" href="#">HOMEM</a></li>
+                            <a class="nav-link px-lg-3" href="#">HOMEM</a>
+                        </li>
+
                         <li class="nav-item">
-                        <a class="nav-link px-lg-3" href="#">CRIANÇA</a></li>
-                        <li class="nav-item">  
+                            <a class="nav-link px-lg-3" href="#">CRIANÇA</a>
+                        </li>
                     </ul>
                 </div>
 
                 <div class="bora_icon navbar-brand position-absolute start-50 translate-middle-x">
-                    <a class="navbar-brand" href="#"><img src="../assets/images/icons/BORA icon.svg" alt="Logo" ></a>
+                    <a class="navbar-brand" href="#">
+                        <img src="../assets/images/icons/BORA icon.svg" alt="Logo">
+                    </a>
                 </div>
 
                 <div class="d-flex">
-                    <a class="px-2" href="#"><img src="../assets/images/icons/Search Icon.svg" alt="Logo" ></a>
-                    <a class="px-2 bag-icon" href="#"><img src="../assets/images/icons/Bag icon.svg" alt="Logo" ></a>
+                    <a class="px-2" href="#">
+                        <img src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
+                    </a>
+
+                    <a class="px-2 bag-icon" href="#">
+                        <img src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
+                    </a>
                 </div>
+
             </div>
         </nav>
         <div 
@@ -86,4 +102,43 @@
             </div>
         </div>
     </header>
+
+    <!-- Offcanvas -->
+    <div 
+        class="offcanvas offcanvas-start" 
+        tabindex="-1" 
+        id="menuOffcanvas" 
+        aria-labelledby="menuOffcanvasLabel"
+    >
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="menuOffcanvasLabel">Menu</h5>
+
+            <button 
+                type="button" 
+                class="btn-close" 
+                data-bs-dismiss="offcanvas" 
+                aria-label="Fechar"
+            ></button>
+        </div>
+
+        <div class="offcanvas-body">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">MULHER</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">HOMEM</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">CRIANÇA</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
 </html>
