@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="../bootstrap/bootstrap.css">
-    <link rel="stylesheet" href="../assets/css/F.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
 
     <title>Document</title>
 
@@ -219,11 +219,16 @@
                         <img src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
                     </a>
 
-                    <a class="px-2 bag-icon" href="#">
+                    <button 
+                        class="cart-button px-2 bag-icon border-0 bg-transparent p-0" 
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#cartOffcanvas"
+                        aria-controls="cartOffcanvas"
+                        aria-label="Abrir carrinho">
                         <img src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
-                    </a>
+                    </button>
                 </div>
-
             </div>
         </nav>
     </header>
@@ -280,9 +285,15 @@
                             <img src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
                         </a>
 
-                        <a class="px-2 bag-icon" href="#">
+                        <button 
+                            class="cart-button px-2 bag-icon border-0 bg-transparent p-0" 
+                            type="button"
+                            data-bs-toggle="offcanvas"
+                            data-bs-target="#cartOffcanvas"
+                            aria-controls="cartOffcanvas"
+                            aria-label="Abrir carrinho">
                             <img src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
-                        </a>
+                        </button>
                     </div>
 
                 </div>
@@ -350,6 +361,81 @@
         </div>
     </div>
 
+
+
+   
+    <!-- CARRINHO OFFCANVAS -->
+        <div 
+            class="offcanvas offcanvas-end cart-offcanvas" 
+            tabindex="-1" 
+            id="cartOffcanvas"
+        >
+            <div class="offcanvas-body p-0">
+
+                <div class="cart-top d-flex align-items-center justify-content-between">
+                    <h2>O seu cesto</h2>
+
+                    <button 
+                        class="cart-close border-0 bg-transparent p-0" 
+                        type="button" 
+                        data-bs-dismiss="offcanvas" 
+                        aria-label="Fechar carrinho"
+                    >
+                        ×
+                    </button>
+                </div>
+
+                <div class="cart-empty text-center">
+                    <img 
+                        class="cart-bag-icon" 
+                        src="../assets/images/icons/Bag icon.svg" 
+                        alt="Cesto"
+                    >
+
+                    <p class="cart-empty-title">O seu cesto está vazio</p>
+
+                    <a href="#" class="cart-continue">Continuar a comprar</a>
+                </div>
+
+                <div class="cart-login text-center">
+                    <p>Já tem conta?</p>
+
+                    <span>
+                        <a href="#">Inicie sessão</a> e não perca nenhuma oferta.
+                    </span>
+                </div>
+
+                <div class="cart-recommended">
+                    <p>Recomendado para si</p>
+
+                    <div class="cart-products">
+
+                        <a href="#" class="cart-product">
+                            <div class="cart-product-img cart-product-img-1"></div>
+
+                            <div class="cart-product-info">
+                                <span>Hoodie Surf Ra...</span>
+                                <span>69,99 €</span>
+                            </div>
+
+                            <span class="cart-heart">♡</span>
+                        </a>
+
+                        <a href="#" class="cart-product">
+                            <div class="cart-product-img cart-product-img-2"></div>
+
+                            <div class="cart-product-info">
+                                <span>Pocket Tank Top</span>
+                                <span>19,99 €</span>
+                            </div>
+
+                            <span class="cart-heart">♡</span>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
