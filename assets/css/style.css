@@ -514,7 +514,49 @@ body {
 
 /*JOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAooooooooooooooooooooooooooooooooo*/
 
+/* MONTRA DE PRODUTOS */
 
+/* IMAGENS */
+
+.img-produto {
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* Variante 1: Garante formato quadrado (1:1) */
+.card-img {
+    aspect-ratio: 1 / 1;
+}
+
+/* Variante 2: Garante formato vertical de moda (3:4) */
+.card-img-top {
+    aspect-ratio: 3 / 4;
+}
+
+
+/* MICRO-INTERAÇÕES */
+
+/* Efeito de aproximação na imagem ao passar o rato */
+.card:hover .img-produto {
+    transform: scale(1.03);
+}
+
+/* Botão de favoritos (Coração) */
+.fav-button {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Altera para a cor creme definida pelo Filipe e aumenta ligeiramente */
+.fav-button:hover {
+    color: #FFEECC !important;
+    transform: scale(1.15);
+}
+
+/* Efeito de clique físico comprimido */
+.fav-button:active {
+    transform: scale(0.9);
+}
 
 
 
