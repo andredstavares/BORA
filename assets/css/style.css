@@ -1,8 +1,126 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS (DE TODOS)
+========================================= */
 
 
 
+/* =========================================
+   1. DEFINIÇÃO DAS VARIÁVEIS DE CORES
+========================================= */
+:root {
+    /* White Beige */
+    --bs-white-beige: #FFFAEF;
+    --bs-white-beige-rgb: 255, 250, 239;
+  
+    /* Light Beige */
+    --bs-light-beige: #FFEECC;
+    --bs-light-beige-rgb: 255, 238, 204;
+  
+    /* Charcoal */
+    --bs-charcoal: #1F1F1F;
+    --bs-charcoal-rgb: 31, 31, 31;
+  
+    /* Sandstone */
+    --bs-sandstone: #B58975;
+    --bs-sandstone-rgb: 181, 137, 117;
+  
+    /* Light Charcoal */
+    --bs-light-charcoal: #808080;
+    --bs-light-charcoal-rgb: 128, 128, 128;
+  }
+  
+  /* =========================================
+     2. CLASSES DE FUNDO (BACKGROUND)
+  ========================================= */
+  .bg-white-beige { background-color: var(--bs-white-beige) !important; }
+  .bg-light-beige { background-color: var(--bs-light-beige) !important; }
+  .bg-charcoal { background-color: var(--bs-charcoal) !important; }
+  .bg-sandstone { background-color: var(--bs-sandstone) !important; }
+  .bg-light-charcoal { background-color: var(--bs-light-charcoal) !important; }
+  
+  /* =========================================
+     3. CLASSES DE TEXTO
+  ========================================= */
+  .text-white-beige { color: var(--bs-white-beige) !important; }
+  .text-light-beige { color: var(--bs-light-beige) !important; }
+  .text-charcoal { color: var(--bs-charcoal) !important; }
+  .text-sandstone { color: var(--bs-sandstone) !important; }
+  .text-light-charcoal { color: var(--bs-light-charcoal) !important; }
+  
+  /* =========================================
+     4. CLASSES DE BOTÕES
+  ========================================= */
+  
+  /* --- White Beige --- */
+  .btn-white-beige {
+    color: #000000; 
+    background-color: var(--bs-white-beige);
+    border-color: var(--bs-white-beige);
+  }
+  .btn-white-beige:hover {
+    color: #000000;
+    background-color: #e0dacb; 
+    border-color: #e0dacb;
+  }
+  
+  /* --- Light Beige --- */
+  .btn-light-beige {
+    color: #000000; /* Texto escuro para dar contraste no fundo claro */
+    background-color: var(--bs-light-beige);
+    border-color: var(--bs-light-beige);
+  }
+  .btn-light-beige:hover {
+    color: #000000;
+    background-color: #e6d6b8; /* Tom mais escuro para o hover */
+    border-color: #e6d6b8;
+  }
+  
+  /* --- Charcoal --- */
+  .btn-charcoal {
+    color: #ffffff; /* Texto branco para dar contraste no fundo muito escuro */
+    background-color: var(--bs-charcoal);
+    border-color: var(--bs-charcoal);
+  }
+  .btn-charcoal:hover {
+    color: #ffffff;
+    background-color: #333333; /* Tom ligeiramente mais claro para o hover */
+    border-color: #333333;
+  }
+  
+  /* --- Sandstone --- */
+  .btn-sandstone {
+    color: #ffffff; /* Texto branco para dar contraste */
+    background-color: var(--bs-sandstone);
+    border-color: var(--bs-sandstone);
+  }
+  .btn-sandstone:hover {
+    color: #ffffff;
+    background-color: #9c7665; /* Tom mais escuro para o hover */
+    border-color: #9c7665;
+  }
+  
+  /* --- Light Charcoal --- */
+  .btn-light-charcoal {
+    color: #ffffff; /* Texto branco para dar contraste */
+    background-color: var(--bs-light-charcoal);
+    border-color: var(--bs-light-charcoal);
+  }
+  .btn-light-charcoal:hover {
+    color: #ffffff;
+    background-color: #6e6e6e; /* Tom mais escuro para o hover */
+    border-color: #6e6e6e;
+  }
 
-/*FILIPEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE*/
+
+/* 
+==========================================================================
+==========================================================================
+
+                               F I L I P E 
+
+==========================================================================
+========================================================================== 
+*/
 /* NAVBAR */
 
 /* CONFIGURAÇÕES GERAIS */
@@ -154,7 +272,59 @@ body {
     }
 }
 
-/*JOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAooooooooooooooooooooooooooooooooo*/
+/* 
+==========================================================================
+==========================================================================
+
+                               J O A O 
+
+==========================================================================
+========================================================================== 
+*/
+
+/* MONTRA DE PRODUTOS */
+
+/* IMAGENS */
+
+.img-produto {
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* Variante 1: Garante formato quadrado (1:1) */
+.card-img {
+    aspect-ratio: 1 / 1;
+}
+
+/* Variante 2: Garante formato vertical de moda (3:4) */
+.card-img-top {
+    aspect-ratio: 3 / 4;
+}
+
+
+/* MICRO-INTERAÇÕES */
+
+/* Efeito de aproximação na imagem ao passar o rato */
+.card:hover .img-produto {
+    transform: scale(1.03);
+}
+
+/* Botão de favoritos (Coração) */
+.fav-button {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Altera para a cor creme definida pelo Filipe e aumenta ligeiramente */
+.fav-button:hover {
+    color: #FFEECC !important;
+    transform: scale(1.15);
+}
+
+/* Efeito de clique físico comprimido */
+.fav-button:active {
+    transform: scale(0.9);
+}
 
 
 
@@ -164,14 +334,34 @@ body {
 
 
 
+/* 
+==========================================================================
+==========================================================================
+
+                               A N D R E 
+
+==========================================================================
+========================================================================== 
+*/
 
 
-/*ANDREEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE*/ 
 
 
 
 
-/*OSCARRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR*/
+
+
+
+/* 
+==========================================================================
+==========================================================================
+
+                               O S C A R
+
+==========================================================================
+========================================================================== 
+*/
+
 .footer-bora {
     background: #1f1f1f;
     padding: 38px 30px 55px;
