@@ -62,6 +62,16 @@
     background-color: #e0dacb; 
     border-color: #e0dacb;
   }
+  .btn-outline-white-beige {
+    color: var(--bs-white-beige);
+    border-color: var(--bs-white-beige);
+    background-color: transparent;
+  }
+  .btn-outline-white-beige:hover {
+    color: #000000; /* Fica com texto preto ao passar o rato (fundo claro) */
+    background-color: var(--bs-white-beige);
+    border-color: var(--bs-white-beige);
+  }
   
   /* --- Light Beige --- */
   .btn-light-beige {
@@ -73,6 +83,16 @@
     color: #000000;
     background-color: #e6d6b8; /* Tom mais escuro para o hover */
     border-color: #e6d6b8;
+  }
+  .btn-outline-light-beige {
+    color: var(--bs-light-beige);
+    border-color: var(--bs-light-beige);
+    background-color: transparent;
+  }
+  .btn-outline-light-beige:hover {
+    color: #000000; /* Fica com texto preto ao passar o rato (fundo claro) */
+    background-color: var(--bs-light-beige);
+    border-color: var(--bs-light-beige);
   }
   
   /* --- Charcoal --- */
@@ -86,6 +106,16 @@
     background-color: #333333; /* Tom ligeiramente mais claro para o hover */
     border-color: #333333;
   }
+  .btn-outline-charcoal {
+    color: var(--bs-charcoal);
+    border-color: var(--bs-charcoal);
+    background-color: transparent;
+  }
+  .btn-outline-charcoal:hover {
+    color: #ffffff; /* Fica com texto branco ao passar o rato (fundo escuro) */
+    background-color: var(--bs-charcoal);
+    border-color: var(--bs-charcoal);
+  }
   
   /* --- Sandstone --- */
   .btn-sandstone {
@@ -98,6 +128,16 @@
     background-color: #9c7665; /* Tom mais escuro para o hover */
     border-color: #9c7665;
   }
+  .btn-outline-sandstone {
+    color: var(--bs-sandstone);
+    border-color: var(--bs-sandstone);
+    background-color: transparent;
+  }
+  .btn-outline-sandstone:hover {
+    color: #ffffff; /* Fica com texto branco ao passar o rato */
+    background-color: var(--bs-sandstone);
+    border-color: var(--bs-sandstone);
+  }
   
   /* --- Light Charcoal --- */
   .btn-light-charcoal {
@@ -109,6 +149,16 @@
     color: #ffffff;
     background-color: #6e6e6e; /* Tom mais escuro para o hover */
     border-color: #6e6e6e;
+  }
+  .btn-outline-light-charcoal {
+    color: var(--bs-light-charcoal);
+    border-color: var(--bs-light-charcoal);
+    background-color: transparent;
+  }
+  .btn-outline-light-charcoal:hover {
+    color: #ffffff; /* Fica com texto branco ao passar o rato */
+    background-color: var(--bs-light-charcoal);
+    border-color: var(--bs-light-charcoal);
   }
 
 
