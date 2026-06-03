@@ -3,7 +3,6 @@
 ========================================= */
 
 
-
 /* =========================================
    1. DEFINIÇÃO DAS VARIÁVEIS DE CORES
 ========================================= */
@@ -27,140 +26,139 @@
     /* Light Charcoal */
     --bs-light-charcoal: #808080;
     --bs-light-charcoal-rgb: 128, 128, 128;
-  }
+}
   
-  /* =========================================
-     2. CLASSES DE FUNDO (BACKGROUND)
-  ========================================= */
-  .bg-white-beige { background-color: var(--bs-white-beige) !important; }
-  .bg-light-beige { background-color: var(--bs-light-beige) !important; }
-  .bg-charcoal { background-color: var(--bs-charcoal) !important; }
-  .bg-sandstone { background-color: var(--bs-sandstone) !important; }
-  .bg-light-charcoal { background-color: var(--bs-light-charcoal) !important; }
-  
-  /* =========================================
-     3. CLASSES DE TEXTO
-  ========================================= */
-  .text-white-beige { color: var(--bs-white-beige) !important; }
-  .text-light-beige { color: var(--bs-light-beige) !important; }
-  .text-charcoal { color: var(--bs-charcoal) !important; }
-  .text-sandstone { color: var(--bs-sandstone) !important; }
-  .text-light-charcoal { color: var(--bs-light-charcoal) !important; }
-  
-  /* =========================================
-     4. CLASSES DE BOTÕES
-  ========================================= */
-  
-  /* --- White Beige --- */
-  .btn-white-beige {
-    color: #000000; 
-    background-color: var(--bs-white-beige);
-    border-color: var(--bs-white-beige);
-  }
-  .btn-white-beige:hover {
-    color: #000000;
-    background-color: #e0dacb; 
-    border-color: #e0dacb;
-  }
-  .btn-outline-white-beige {
-    color: var(--bs-white-beige);
-    border-color: var(--bs-white-beige);
-    background-color: transparent;
-  }
-  .btn-outline-white-beige:hover {
-    color: #000000; /* Fica com texto preto ao passar o rato (fundo claro) */
-    background-color: var(--bs-white-beige);
-    border-color: var(--bs-white-beige);
-  }
-  
-  /* --- Light Beige --- */
-  .btn-light-beige {
-    color: #000000; /* Texto escuro para dar contraste no fundo claro */
-    background-color: var(--bs-light-beige);
-    border-color: var(--bs-light-beige);
-  }
-  .btn-light-beige:hover {
-    color: #000000;
-    background-color: #e6d6b8; /* Tom mais escuro para o hover */
-    border-color: #e6d6b8;
-  }
-  .btn-outline-light-beige {
-    color: var(--bs-light-beige);
-    border-color: var(--bs-light-beige);
-    background-color: transparent;
-  }
-  .btn-outline-light-beige:hover {
-    color: #000000; /* Fica com texto preto ao passar o rato (fundo claro) */
-    background-color: var(--bs-light-beige);
-    border-color: var(--bs-light-beige);
-  }
-  
-  /* --- Charcoal --- */
-  .btn-charcoal {
-    color: #ffffff; /* Texto branco para dar contraste no fundo muito escuro */
-    background-color: var(--bs-charcoal);
-    border-color: var(--bs-charcoal);
-  }
-  .btn-charcoal:hover {
-    color: #ffffff;
-    background-color: #333333; /* Tom ligeiramente mais claro para o hover */
-    border-color: #333333;
-  }
-  .btn-outline-charcoal {
-    color: var(--bs-charcoal);
-    border-color: var(--bs-charcoal);
-    background-color: transparent;
-  }
-  .btn-outline-charcoal:hover {
-    color: #ffffff; /* Fica com texto branco ao passar o rato (fundo escuro) */
-    background-color: var(--bs-charcoal);
-    border-color: var(--bs-charcoal);
-  }
-  
-  /* --- Sandstone --- */
-  .btn-sandstone {
-    color: #ffffff; /* Texto branco para dar contraste */
-    background-color: var(--bs-sandstone);
-    border-color: var(--bs-sandstone);
-  }
-  .btn-sandstone:hover {
-    color: #ffffff;
-    background-color: #9c7665; /* Tom mais escuro para o hover */
-    border-color: #9c7665;
-  }
-  .btn-outline-sandstone {
-    color: var(--bs-sandstone);
-    border-color: var(--bs-sandstone);
-    background-color: transparent;
-  }
-  .btn-outline-sandstone:hover {
-    color: #ffffff; /* Fica com texto branco ao passar o rato */
-    background-color: var(--bs-sandstone);
-    border-color: var(--bs-sandstone);
-  }
-  
-  /* --- Light Charcoal --- */
-  .btn-light-charcoal {
-    color: #ffffff; /* Texto branco para dar contraste */
-    background-color: var(--bs-light-charcoal);
-    border-color: var(--bs-light-charcoal);
-  }
-  .btn-light-charcoal:hover {
-    color: #ffffff;
-    background-color: #6e6e6e; /* Tom mais escuro para o hover */
-    border-color: #6e6e6e;
-  }
-  .btn-outline-light-charcoal {
-    color: var(--bs-light-charcoal);
-    border-color: var(--bs-light-charcoal);
-    background-color: transparent;
-  }
-  .btn-outline-light-charcoal:hover {
-    color: #ffffff; /* Fica com texto branco ao passar o rato */
-    background-color: var(--bs-light-charcoal);
-    border-color: var(--bs-light-charcoal);
-  }
+/* =========================================
+   2. CLASSES DE FUNDO (BACKGROUND)
+========================================= */
+.bg-white-beige { background-color: var(--bs-white-beige) !important; }
+.bg-light-beige { background-color: var(--bs-light-beige) !important; }
+.bg-charcoal { background-color: var(--bs-charcoal) !important; }
+.bg-sandstone { background-color: var(--bs-sandstone) !important; }
+.bg-light-charcoal { background-color: var(--bs-light-charcoal) !important; }
 
+/* =========================================
+   3. CLASSES DE TEXTO
+========================================= */
+.text-white-beige { color: var(--bs-white-beige) !important; }
+.text-light-beige { color: var(--bs-light-beige) !important; }
+.text-charcoal { color: var(--bs-charcoal) !important; }
+.text-sandstone { color: var(--bs-sandstone) !important; }
+.text-light-charcoal { color: var(--bs-light-charcoal) !important; }
+
+/* =========================================
+   4. CLASSES DE BOTÕES
+========================================= */
+
+/* --- White Beige --- */
+.btn-white-beige {
+  color: #000000 !important; 
+  background-color: var(--bs-white-beige) !important;
+  border-color: var(--bs-white-beige) !important;
+}
+.btn-white-beige:hover {
+  color: #000000 !important;
+  background-color: #e2daca !important; 
+  border-color: #e2daca !important;
+}
+.btn-outline-white-beige {
+  color: var(--bs-white-beige) !important;
+  border-color: var(--bs-white-beige) !important;
+  background-color: transparent !important;
+}
+.btn-outline-white-beige:hover {
+  color: #000000 !important;
+  background-color: var(--bs-white-beige) !important;
+  border-color: var(--bs-white-beige) !important;
+}
+
+/* --- Light Beige --- */
+.btn-light-beige {
+  color: #000000 !important;
+  background-color: var(--bs-light-beige) !important;
+  border-color: var(--bs-light-beige) !important;
+}
+.btn-light-beige:hover {
+  color: #000000 !important;
+  background-color: #e6d6b8 !important;
+  border-color: #e6d6b8 !important;
+}
+.btn-outline-light-beige {
+  color: var(--bs-light-beige) !important;
+  border-color: var(--bs-light-beige) !important;
+  background-color: transparent !important;
+}
+.btn-outline-light-beige:hover {
+  color: #000000 !important;
+  background-color: var(--bs-light-beige) !important;
+  border-color: var(--bs-light-beige) !important;
+}
+
+/* --- Charcoal --- */
+.btn-charcoal {
+  color: #FFFAEF !important;
+  background-color: var(--bs-charcoal) !important;
+  border-color: var(--bs-charcoal) !important;
+}
+.btn-charcoal:hover {
+  color: #FFFAEF !important;
+  background-color: #333333 !important;
+  border-color: #333333 !important;
+}
+.btn-outline-charcoal {
+  color: var(--bs-charcoal) !important;
+  border-color: var(--bs-charcoal) !important;
+  background-color: transparent !important;
+}
+.btn-outline-charcoal:hover {
+  color: #FFFAEF !important;
+  background-color: var(--bs-charcoal) !important;
+  border-color: var(--bs-charcoal) !important;
+}
+
+/* --- Sandstone --- */
+.btn-sandstone {
+  color: #FFFAEF !important;
+  background-color: var(--bs-sandstone) !important;
+  border-color: var(--bs-sandstone) !important;
+}
+.btn-sandstone:hover {
+  color: #FFFAEF !important;
+  background-color: #9c7665 !important;
+  border-color: #9c7665 !important;
+}
+.btn-outline-sandstone {
+  color: var(--bs-sandstone) !important;
+  border-color: var(--bs-sandstone) !important;
+  background-color: transparent !important;
+}
+.btn-outline-sandstone:hover {
+  color: #FFFAEF !important;
+  background-color: var(--bs-sandstone) !important;
+  border-color: var(--bs-sandstone) !important;
+}
+
+/* --- Light Charcoal --- */
+.btn-light-charcoal {
+  color: #FFFAEF !important;
+  background-color: var(--bs-light-charcoal) !important;
+  border-color: var(--bs-light-charcoal) !important;
+}
+.btn-light-charcoal:hover {
+  color: #FFFAEF !important;
+  background-color: #6e6e6e !important;
+  border-color: #6e6e6e !important;
+}
+.btn-outline-light-charcoal {
+  color: var(--bs-light-charcoal) !important;
+  border-color: var(--bs-light-charcoal) !important;
+  background-color: transparent !important;
+}
+.btn-outline-light-charcoal:hover {
+  color: #FFFAEF !important;
+  background-color: var(--bs-light-charcoal) !important;
+  border-color: var(--bs-light-charcoal) !important;
+}
 
 /* 
 ==========================================================================
@@ -394,8 +392,13 @@ body {
 ========================================================================== 
 */
 
+.logo-size-lg {
+    height: 50px;
+}
 
-
+.logo-size-sm {
+    height: 15px;
+}
 
 
 
