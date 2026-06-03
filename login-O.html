@@ -1,16 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Login </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+
+  <link rel="stylesheet" href="../bootstrap/bootstrap.css">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header>
-        <nav>
-            
-        </nav>
-    </header>
-    
+
+  <main class="login-page">
+
+    <section class="login-box">
+
+      <img src="../assets/images/icons/LogoWhiteBeige.svg" alt="Logótipo Bora" class="logo">
+
+      <div class="tabs d-flex justify-content-center gap-4">
+        <a href="#" class="active">INICIAR SESSÃO</a>
+        <a href="#">CRIAR CONTA</a>
+      </div>
+
+      <form>
+        <input type="email" class="form-control mb-3" placeholder="E-mail *">
+
+        <input type="password" class="form-control mb-1" placeholder="Password *">
+
+        <a href="#" class="forgot-password">Esqueceu-se da password?</a>
+
+        <div class="form-check my-3">
+          <input class="form-check-input" type="checkbox" id="remember">
+          <label class="form-check-label" for="remember">
+            Memorizar escolha
+          </label>
+        </div>
+
+        <button type="submit" class="btn login-btn w-100">
+          Entrar
+        </button>
+
+        <p class="text-center my-3">OU</p>
+
+        <button type="button" class="social-btn w-100 mb-3">
+          <span></span> Continuar com Apple
+        </button>
+
+        <button type="button" class="social-btn w-100">
+          <span>G</span> Continuar com Google
+        </button>
+      </form>
+
+    </section>
+
+    <img src="Imagem q falta" alt="Fundo" class="bg-img bg-left">
+    <img src="Imagem q falta" alt="Fundo" class="bg-img bg-right">
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
