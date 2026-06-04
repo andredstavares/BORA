@@ -391,8 +391,305 @@ body {
     transform: scale(0.9);
 }
 
+/* ==========================================================================
+   ESTILOS GERAIS DA MARCA (Estrutura Base)
+   ========================================================================== */
+
+.custom-navbar-height {
+    height: 80px;
+}
+
+.custom-nav-link {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #F5F2EB !important;
+}
+
+.custom-nav-link:hover {
+    opacity: 0.8;
+}
+
+.custom-bag-align {
+    margin-bottom: 2px;
+}
+
+/* ==========================================================================
+   MENUS OFFCANVAS (Menu Lateral e Carrinho)
+   ========================================================================== */
+
+.custom-offcanvas {
+    background-color: #F5F2EB !important;
+    width: 100% !important;
+}
+
+@media (min-width: 768px) {
+    .custom-offcanvas {
+        width: 450px !important;
+    }
+}
+
+/* Menu Lateral Escuro */
+.menu-offcanvas {
+    background-color: #1A1A1A !important;
+}
+
+.menu-top-desktop {
+    height: 80px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.custom-mobile-top-height {
+    height: 60px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.custom-mobile-logo img {
+    height: 22px;
+    width: auto;
+}
+
+.menu-category {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+}
+
+.menu-links-font a {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+}
+
+.menu-bottom-font a {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    color: #555555 !important;
+}
+
+.menu-bottom-font a span img {
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+    opacity: 0.7;
+}
+
+/* Carrinho de Compras */
+.custom-cart-top-height {
+    height: 80px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.cart-title-font {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+}
+
+.custom-close-size {
+    font-size: 32px;
+    font-weight: 300;
+}
+
+.custom-cart-bag-size {
+    width: 38px;
+    height: auto;
+    opacity: 0.8;
+}
+
+.custom-continue-size {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+.custom-login-subsize {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    color: #666666;
+}
+
+.custom-recommended-title-size {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.custom-product-aspect {
+    aspect-ratio: 3 / 4;
+    background-size: cover;
+    background-position: center;
+    background-color: #EAE6DF;
+}
+
+.cart-product-img-1 {
+    background-image: url('../images/products/hoodie-surf.jpg');
+}
+
+.cart-product-img-2 {
+    background-image: url('../images/products/tank-top.jpg');
+}
+
+.text-product-font {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+}
+
+/* Efeito de Linha no Hover */
+.hover-underline {
+    position: relative;
+    display: inline-block;
+}
+
+.hover-underline::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 1px;
+    bottom: -2px;
+    left: 0;
+    background-color: currentColor;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+
+.hover-underline:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* ==========================================================================
+   ESTILOS ISOLADOS PARA A PÁGINA ABOUT (Figma Match - Responsivo Mobile)
+   ========================================================================== */
+
+/* Transparência e posicionamento absoluto do Header sobre a imagem */
+.custom-about-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1030; 
+}
+
+.custom-about-header .navbar {
+    background-color: transparent !important;
+}
+
+/* Background total ocupando 100% da viewport */
+.about-bg {
+    min-height: 100vh; 
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    padding-top: 100px; 
+    overflow: hidden;
+}
+
+/* Camada de fundo com o Blur reduzido para metade */
+.about-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+                      url('../images/about/Gemini_Generated_Image_cgv8cfcgv8cfcgv8.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    filter: blur(4px);
+    transform: scale(1.02);
+    z-index: -1;
+}
+
+/* Garante que o conteúdo fica acima do fundo desfocado */
+.about-bg .content-container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Título para Computador/Desktop (Padrão) */
+body .about-bg h1.about-title {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 52px !important;
+    letter-spacing: 3px !important;
+    text-transform: uppercase !important;
+    margin-bottom: 25px !important;
+    display: block !important;
+}
+
+/* Logótipo ondulado para Computador/Desktop */
+.about-bg .about-logo-img {
+    height: 55px !important;
+    width: auto !important;
+    filter: none !important;
+    margin-top: 0 !important; 
+    margin-bottom: 2.5rem !important; 
+}
+
+/* Restrições de largura do bloco de linhas */
+.about-bg .about-text-container {
+    max-width: 950px; 
+}
+
+/* Configuração de cada parágrafo (Computador) */
+.about-bg .about-text {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.3;
+    letter-spacing: 0px;
+    opacity: 0.95;
+    margin-bottom: 0.7rem;
+}
+
+.about-bg .about-text:last-child {
+    margin-bottom: 0;
+}
 
 
+/* ==========================================================================
+   MUDANÇAS EXCLUSIVAS PARA MOBILE (Ecrãs até 768px de largura)
+   ========================================================================== */
+@media (max-width: 767.98px) {
+    
+    /* Ajusta o espaçamento do topo no mobile para centrar melhor o conteúdo */
+    .about-bg {
+        padding-top: 80px;
+    }
+
+    /* Diminui o tamanho do título "SOBRE A" no telemóvel para condizer com o estilo do Figma */
+    body .about-bg h1.about-title {
+        font-size: 32px !important; /* Mapeia com o Big Title 32 do teu projeto */
+        letter-spacing: 2px !important;
+        margin-bottom: 15px !important;
+    }
+
+    /* Reduz proporcionalmente o tamanho do logo "BORA" ondulado */
+    .about-bg .about-logo-img {
+        height: 35px !important; /* Mais pequeno para equilibrar com o título */
+        margin-bottom: 2rem !important;
+    }
+
+    /* Faz com que o bloco de texto ocupe quase a largura toda do ecrã mobile */
+    .about-bg .about-text-container {
+        max-width: 100% !important;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* Diminui ligeiramente o tamanho da letra do Manifesto (Body 14) */
+    .about-bg .about-text {
+        font-size: 13.5px !important; /* Baseado na hierarquia de texto do teu painel */
+        line-height: 1.4;
+        margin-bottom: 0.9rem; /* Dá um pouco mais de ar entre blocos pequenos */
+    }
+}
 
 
 

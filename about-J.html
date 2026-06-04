@@ -1,17 +1,248 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> About </title>
+
+    <!-- Google Fonts - Importação da Fonte Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link class="bootstrap-css" rel="stylesheet" href="../bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <title>Sobre - BORA</title>
 </head>
-<body>
-    
-    <header>
-        <nav>
-                        
+
+<body class="bg-dark">
+
+    <!-- Header Transparente e Flutuante -->
+    <header class="custom-about-header w-100">
+        <nav class="navbar navbar-expand-md py-0 custom-navbar-height bg-transparent">
+            <div class="container-fluid">
+
+                <!-- Botão que abre o menu -->
+                <button 
+                    class="menu-button border-0 bg-transparent p-0" 
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#menuOffcanvas"
+                    aria-controls="menuOffcanvas"
+                    aria-label="Abrir menu"
+                >
+                    <img src="../assets/images/icons/Menu Icon.svg" alt="Menu">
+                </button>
+
+                <!-- Links desktop -->
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link px-md-3 custom-nav-link" href="#">MULHER</a></li>
+                        <li class="nav-item"><a class="nav-link px-md-3 custom-nav-link" href="#">HOMEM</a></li>
+                        <li class="nav-item"><a class="nav-link px-md-3 custom-nav-link" href="#">CRIANÇA</a></li>
+                    </ul>
+                </div>
+
+                <!-- Logo centro -->
+                <div class="bora_icon navbar-brand position-absolute start-50 translate-middle-x m-0 p-0">
+                    <a class="navbar-brand me-0" href="../index-A.html">
+                        <img src="../assets/images/icons/LogoLightBeige.svg" alt="Logo">
+                    </a>
+                </div>
+
+                <!-- Ícones direita -->
+                <div class="d-flex justify-content-end align-items-center">
+                    <a class="pe-2" href="#">
+                        <img src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
+                    </a>
+
+                    <!-- Botão que abre o carrinho -->
+                    <button 
+                        class="cart-button ps-2 border-0 bg-transparent p-0 custom-bag-align" 
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#cartOffcanvas"
+                        aria-controls="cartOffcanvas"
+                        aria-label="Abrir carrinho"
+                    >
+                        <img src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
+                    </button>
+                </div>
+            </div>
         </nav>
     </header>
+
+    <!-- BLOCO PRINCIPAL (Fundo com imagem total + Estrutura de Manifesto do Figma) -->
+    <main class="about-bg d-flex align-items-center justify-content-center text-center">
+        <div class="px-3 content-container">
+            <!-- Título "SOBRE A" usando o bege mais escuro configurado pelo André -->
+            <h1 class="about-title text-light-beige m-0">SOBRE A</h1>
+            
+            <!-- Logótipo BORA Ondulado -->
+            <div class="about-logo-wrapper">
+                <img src="../assets/images/icons/LogoLightBeige.svg" alt="BORA Logo" class="about-logo-img">
+            </div>
+            
+            <!-- Texto dividido frase a frase com as classes de cor unificadas do projeto -->
+            <div class="about-text-container mx-auto text-white-beige">
+                <p class="about-text">A BORA é uma marca portuguesa inspirada na ligação entre o mar, o skate e a cultura urbana.</p>
+                <p class="about-text">Nascida entre a costa atlântica e as ruas da cidade, procura representar um estilo de vida criativo e autêntico.</p>
+                <p class="about-text">As coleções combinam influências surf-skate com design contemporâneo e peças confortáveis para o dia a dia.</p>
+                <p class="about-text">Cada produto reflete a energia da comunidade que vive entre ondas, cidade e expressão artística.</p>
+                <p class="about-text">Mais do que roupa, a BORA representa movimento, identidade e liberdade.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- MENU OFFCANVAS -->
+    <div 
+        class="offcanvas offcanvas-start custom-offcanvas menu-offcanvas" 
+        tabindex="-1" 
+        id="menuOffcanvas"
+        aria-labelledby="menuOffcanvasLabel"
+    >
+        <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
+
+            <!-- Topo desktop -->
+            <div class="menu-top-desktop d-none d-md-flex align-items-center px-3">
+                <button class="border-0 bg-transparent p-0 me-3" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar menu">
+                    <img class="menu-icons-img" src="../assets/images/icons/Menu Icon.svg" alt="Menu">
+                </button>
+
+                <nav class="d-flex align-items-center gap-3">
+                    <a class="menu-category nav-link text-black p-0" href="#">MULHER</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">HOMEM</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">CRIANÇA</a>
+                </nav>
+            </div>
+
+            <!-- Topo mobile -->
+            <div class="d-md-none">
+                <div class="position-relative d-flex align-items-center px-3 custom-mobile-top-height">
+                    <button class="border-0 bg-transparent p-0" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar menu">
+                        <img class="menu-icons-img" src="../assets/images/icons/Menu Icon.svg" alt="Menu">
+                    </button>
+
+                    <a class="position-absolute start-50 translate-middle-x custom-mobile-logo" href="#">
+                        <img class="menu-icons-img" src="../assets/images/icons/LogoLightBeige.svg" alt="Logo">
+                    </a>
+
+                    <div class="d-flex align-items-center ms-auto">
+                        <a class="px-2" href="#">
+                            <img class="menu-icons-img" src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
+                        </a>
+                        <button class="px-2 border-0 bg-transparent p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Abrir carrinho">
+                            <img class="menu-icons-img" src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
+                        </button>
+                    </div>
+                </div>
+
+                <nav class="d-flex justify-content-center gap-4 pt-2 pb-4">
+                    <a class="menu-category nav-link text-black p-0" href="#">MULHER</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">HOMEM</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">CRIANÇA</a>
+                </nav>
+            </div>
+
+            <!-- Conteúdo do menu -->
+            <div class="menu-content px-4 pt-4 pt-md-5">
+                <div class="d-flex flex-column gap-2 menu-links-font">
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Novidades</a>
+                </div>
+            </div>
+
+            <div class="menu-content px-4 pt-4 pt-md-5">
+                <div class="d-flex flex-column gap-2 menu-links-font">
+                    <a class="text-danger text-decoration-none hover-underline fw-semibold" href="#">Promoções</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">SEA BREEZE Coleção</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Bestsellers</a>
+                </div>
+
+                <div class="d-flex flex-column gap-2 menu-links-font mt-4 pt-2">
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Roupa</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Roupa Interior</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Calçado</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Acessórios</a>
+                </div>
+            </div>
+
+            <!-- Links de baixo -->
+            <div class="mt-auto px-4 pb-4 d-flex flex-column gap-1 menu-bottom-font">
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/User.svg" alt=""> </span>Login / Registar-me</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Heart.svg" alt=""> </span>Favoritos</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Mail.svg" alt=""> </span>Newsletter</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Message square.svg" alt=""> </span>Contacte-nos</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Moon.svg" alt=""> </span>Tema: Claro</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Globe.svg" alt=""> </span>Idioma: Português</a>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- CARRINHO OFFCANVAS -->
+    <div 
+        class="offcanvas offcanvas-end custom-offcanvas cart-offcanvas" 
+        tabindex="-1" 
+        id="cartOffcanvas"
+        aria-labelledby="cartOffcanvasLabel"
+    >
+        <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
+
+            <!-- Topo do carrinho -->
+            <div class="d-flex align-items-center justify-content-between px-4 custom-cart-top-height">
+                <h2 id="cartOffcanvasLabel" class="m-0 text-black fw-normal cart-title-font">O seu cesto</h2>
+                <button class="border-0 bg-transparent p-0 text-black lh-1 custom-close-size" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar carrinho">×</button>
+            </div>
+
+            <!-- Cesto vazio -->
+            <div class="text-center pt-5 mt-2 mt-md-0">
+                <img class="menu-icons-img mb-3 custom-cart-bag-size" src="../assets/images/icons/Bag icon.svg" alt="Cesto">
+                <p class="m-0 text-black fs-6">O seu cesto está vazio</p>
+                <a href="#" class="d-inline-block mt-1 text-black text-decoration-underline custom-continue-size">Continuar a comprar</a>
+            </div>
+
+            <!-- Login -->
+            <div class="text-center mt-5 pt-3 pt-md-4">
+                <p class="m-0 mb-1 text-black fs-6">Já tem conta?</p>
+                <span class="text-black custom-login-subsize">
+                    <a class="text-black text-decoration-underline" href="#">Inicie sessão</a> e não perca nenhuma oferta.
+                </span>
+            </div>
+
+            <!-- Produtos recomendados -->
+            <div class="mt-auto px-4 pb-4">
+                <p class="m-0 mb-3 text-black custom-recommended-title-size">Recomendado para si</p>
+
+                <div class="row row-cols-2 g-2">
+                    <div class="col">
+                        <a href="#" class="position-relative text-black text-decoration-none d-block">
+                            <div class="w-100 cart-product-img-1 custom-product-aspect"></div>
+                            <div class="mt-2 d-flex flex-column lh-sm text-product-font">
+                                <span>Hoodie Surf Ra...</span>
+                                <span>69,99 €</span>
+                            </div>
+                            <span class="position-absolute end-0 bottom-0 mb-4 pb-1 fs-5">♡</span>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#" class="position-relative text-black text-decoration-none d-block">
+                            <div class="w-100 cart-product-img-2 custom-product-aspect"></div>
+                            <div class="mt-2 d-flex flex-column lh-sm text-product-font">
+                                <span>Pocket Tank Top</span>
+                                <span>19,99 €</span>
+                            </div>
+                            <span class="position-absolute end-0 bottom-0 mb-4 pb-1 fs-5">♡</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
     
+    <!-- JS do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
