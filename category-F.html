@@ -4,8 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link class="bootstrap-css" rel="stylesheet" href="../BORA/bootstrap/bootstrap.css">
-    <link rel="stylesheet" href="../BORA/assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 
     <title>Document</title>
 </head>
@@ -31,9 +35,9 @@
                 <!-- Links desktop -->
                 <div class="collapse navbar-collapse">
                     <ul class="navbar-nav">
-                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-3 custom-nav-link" href="#">MULHER</a></li>
-                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-3 custom-nav-link" href="#">HOMEM</a></li>
-                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-3 custom-nav-link" href="#">CRIANÇA</a></li>
+                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-2 custom-nav-link" href="#">MULHER</a></li>
+                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-2 custom-nav-link" href="#">HOMEM</a></li>
+                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-2 custom-nav-link" href="#">CRIANÇA</a></li>
                     </ul>
                 </div>
 
@@ -220,16 +224,387 @@
         <!-- Antes dos produtos -->
         <section class="row justify-content-between align-items-center pb-5">
             <article class="col-auto ps-40">
-                <h1 class="text-black pb-2 fs-5">NOVIDADES</h1>
-                <a href="#" class="pe-1" ><img src="assets/images/icons/novidades icon 1.svg" alt="disposição 1"></a>
-                <a href="#" class="px-1" ><img src="assets/images/icons/novidades icon 2.svg" alt="disposição 2"></a>
-                <a href="#" class="px-1" ><img src="assets/images/icons/novidades icon 3.svg" alt="disposição 3"></a>
+                <h1 class="text-black ms-1 ps-1 pb-2 fs-5">NOVIDADES</h1>
+                <a href="#" class=" ms-1 ps-1 " ><img src="assets/images/icons/novidades icon 1.svg" alt="disposição 1"></a>
+                <a href="#" class=" ms-1 ps-1 " ><img src="assets/images/icons/novidades icon 2.svg" alt="disposição 2"></a>
+                <a href="#" class="ms-1 ps-1 " ><img src="assets/images/icons/novidades icon 3.svg" alt="disposição 3"></a>
             </article>
             <article class="col-auto  align-self-end p-0">
-                <p class="mb-0 pe-2"> Filtrar</p>
+                <p class="mb-0 pe-4 m"> Filtrar</p>
             </article>
         </section>
+
         <!-- Produtos -->
+
+        <section class="col-12"><!-- LINHA 1 em DESKTOP -->
+            <div class="p-2 h-100">
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="col-12"><!-- LINHA 2 em DESKTOP -->
+            <div class="p-2 h-100">
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="col-12"><!-- LINHA 3 em DESKTOP -->
+            <div class="p-2 h-100">
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="col-12"><!-- LINHA 4 em DESKTOP -->
+            <div class="p-2 h-100">
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 text-dark" type="button" aria-label="Adicionar aos favoritos">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!--Carregar mais-->
         <section>
 
         </section>
