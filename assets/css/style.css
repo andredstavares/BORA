@@ -482,3 +482,142 @@ body {
         font-size: 11px;
     }
 }
+
+
+
+/* LOGIN */
+
+.login-page {
+    min-height: 100vh;
+    background-color: var(--bs-white-beige);
+    position: relative;
+    overflow: hidden;
+}
+
+.login-bg {
+    display: none;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 390px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 20px 16px;
+    background-color: var(--bs-white-beige);
+    position: relative;
+    z-index: 2;
+}
+
+.login-logo {
+    display: block;
+    width: 110px;
+    margin: 20px auto 60px;
+}
+
+.login-tabs {
+    margin-bottom: 45px;
+}
+
+.login-tabs a {
+    color: var(--bs-charcoal);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.login-tabs .active {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.login-form .form-control {
+    height: 46px;
+    border-radius: 0;
+    border: 1px solid var(--bs-light-charcoal);
+    background-color: transparent;
+}
+
+.login-form .form-control:focus {
+    box-shadow: none;
+    border-color: var(--bs-charcoal);
+    background-color: transparent;
+}
+
+.forgot-password {
+    display: inline-block;
+    color: var(--bs-charcoal);
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.login-form .form-check-input {
+    border-radius: 0;
+    border: 1px solid var(--bs-charcoal);
+}
+
+.login-btn {
+    height: 46px;
+    border-radius: 0;
+    background-color: var(--bs-charcoal);
+    color: white;
+    border: none;
+}
+
+.login-btn:hover {
+    background-color: var(--bs-charcoal);
+    color: white;
+}
+
+.social-btn {
+    height: 46px;
+    border: 1px solid var(--bs-charcoal);
+    background-color: transparent;
+    color: var(--bs-charcoal);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.social-btn:hover {
+    background-color: transparent;
+    color: var(--bs-charcoal);
+}
+
+.social-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+
+    .login-bg {
+        display: block;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+    }
+
+    .login-box {
+        max-width: 700px;
+        min-height: 100vh;
+        padding-top: 55px;
+    }
+
+    .login-logo {
+        width: 150px;
+        margin-bottom: 70px;
+    }
+
+    .login-form {
+        width: 465px;
+        margin: 0 auto;
+    }
+}
