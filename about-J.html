@@ -12,14 +12,12 @@
     <link class="bootstrap-css" rel="stylesheet" href="../bootstrap/bootstrap.css">
     <link rel="stylesheet" href="../assets/css/style.css">
 
-    <title>Sobre - BORA</title>
+    <title> Sobre - BORA </title>
 </head>
 
-<body class="bg-dark">
-
-    <!-- Header Transparente e Flutuante -->
-    <header class="custom-about-header w-100">
-        <nav class="navbar navbar-expand-md py-0 custom-navbar-height bg-transparent">
+<body class="bg-transparent">
+    <header>
+        <nav class="navbar navbar-expand-md custom-navbar-height position-absolute top-0 start-0 w-100 z-3 bg-transpa">
             <div class="container-fluid">
 
                 <!-- Botão que abre o menu -->
@@ -29,17 +27,16 @@
                     data-bs-toggle="offcanvas"
                     data-bs-target="#menuOffcanvas"
                     aria-controls="menuOffcanvas"
-                    aria-label="Abrir menu"
-                >
+                    aria-label="Abrir menu">
                     <img src="../assets/images/icons/Menu Icon.svg" alt="Menu">
                 </button>
 
                 <!-- Links desktop -->
                 <div class="collapse navbar-collapse">
                     <ul class="navbar-nav">
-                        <li class="nav-item"><a class="nav-link px-md-3 custom-nav-link" href="#">MULHER</a></li>
-                        <li class="nav-item"><a class="nav-link px-md-3 custom-nav-link" href="#">HOMEM</a></li>
-                        <li class="nav-item"><a class="nav-link px-md-3 custom-nav-link" href="#">CRIANÇA</a></li>
+                        <li class="nav-item"><a class="nav-link px-md-2 custom-nav-link" href="#">MULHER</a></li>
+                        <li class="nav-item"><a class="nav-link px-md-2 custom-nav-link" href="#">HOMEM</a></li>
+                        <li class="nav-item"><a class="nav-link px-md-2 custom-nav-link" href="#">CRIANÇA</a></li>
                     </ul>
                 </div>
 
@@ -63,8 +60,7 @@
                         data-bs-toggle="offcanvas"
                         data-bs-target="#cartOffcanvas"
                         aria-controls="cartOffcanvas"
-                        aria-label="Abrir carrinho"
-                    >
+                        aria-label="Abrir carrinho">
                         <img src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
                     </button>
                 </div>
@@ -72,35 +68,13 @@
         </nav>
     </header>
 
-    <!-- BLOCO PRINCIPAL  -->
-    <main class="about-bg d-flex align-items-center justify-content-center text-center">
-        <div class="px-3 content-container">
-            <!-- Título "SOBRE A"  -->
-            <h1 class="about-title text-light-beige m-0">SOBRE A</h1>
-            
-            <!-- Logótipo BORA Ondulado -->
-            <div class="about-logo-wrapper">
-                <img src="../assets/images/icons/LogoLightBeige.svg" alt="BORA Logo" class="about-logo-img">
-            </div>
-            
-            <!-- Subtítulo/texto -->
-            <div class="about-text-container mx-auto text-white-beige">
-                <p class="about-text">A BORA é uma marca portuguesa inspirada na ligação entre o mar, o skate e a cultura urbana.</p>
-                <p class="about-text">Nascida entre a costa atlântica e as ruas da cidade, procura representar um estilo de vida criativo e autêntico.</p>
-                <p class="about-text">As coleções combinam influências surf-skate com design contemporâneo e peças confortáveis para o dia a dia.</p>
-                <p class="about-text">Cada produto reflete a energia da comunidade que vive entre ondas, cidade e expressão artística.</p>
-                <p class="about-text">Mais do que roupa, a BORA representa movimento, identidade e liberdade.</p>
-            </div>
-        </div>
-    </main>
 
     <!-- MENU OFFCANVAS -->
     <div 
         class="offcanvas offcanvas-start custom-offcanvas menu-offcanvas" 
         tabindex="-1" 
         id="menuOffcanvas"
-        aria-labelledby="menuOffcanvasLabel"
-    >
+        aria-labelledby="menuOffcanvasLabel">
         <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
 
             <!-- Topo desktop -->
@@ -147,7 +121,7 @@
             <!-- Conteúdo do menu -->
             <div class="menu-content px-4 pt-4 pt-md-5">
                 <div class="d-flex flex-column gap-2 menu-links-font">
-                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Novidades</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="../category-F.html">Novidades</a>
                 </div>
             </div>
 
@@ -185,8 +159,7 @@
         class="offcanvas offcanvas-end custom-offcanvas cart-offcanvas" 
         tabindex="-1" 
         id="cartOffcanvas"
-        aria-labelledby="cartOffcanvasLabel"
-    >
+        aria-labelledby="cartOffcanvasLabel">
         <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
 
             <!-- Topo do carrinho -->
@@ -214,33 +187,65 @@
             <div class="mt-auto px-4 pb-4">
                 <p class="m-0 mb-3 text-black custom-recommended-title-size">Recomendado para si</p>
 
-                <div class="row row-cols-2 g-2">
-                    <div class="col">
-                        <a href="#" class="position-relative text-black text-decoration-none d-block">
-                            <div class="w-100 cart-product-img-1 custom-product-aspect"></div>
-                            <div class="mt-2 d-flex flex-column lh-sm text-product-font">
-                                <span>Hoodie Surf Ra...</span>
-                                <span>69,99 €</span>
+                <div class="row">
+                    <div class="col-6">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="overflow-hidden bg-secondary-subtle">
+                                <img src="../assets/images/products/cupro-puff-leg-pants-space-black.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
                             </div>
-                            <span class="position-absolute end-0 bottom-0 mb-4 pb-1 fs-5">♡</span>
-                        </a>
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Item de Roupa</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">35,00 €</p>
+                                </div>
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="col">
-                        <a href="#" class="position-relative text-black text-decoration-none d-block">
-                            <div class="w-100 cart-product-img-2 custom-product-aspect"></div>
-                            <div class="mt-2 d-flex flex-column lh-sm text-product-font">
-                                <span>Pocket Tank Top</span>
-                                <span>19,99 €</span>
+                    <div class="col-6">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="overflow-hidden bg-secondary-subtle">
+                                <img src="../assets/images/products/cupro-puff-leg-pants-space-black.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
                             </div>
-                            <span class="position-absolute end-0 bottom-0 mb-4 pb-1 fs-5">♡</span>
-                        </a>
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Item de Roupa</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">35,00 €</p>
+                                </div>
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
 
         </div>
     </div>
+
+        </div>
+    </div>
+    
+
+    <!-- BLOCO PRINCIPAL  -->
+    <main class="about-bg d-flex align-items-center justify-content-center text-center position-relative overflow-hidden min-vh-100">
+        <div class="position-absolute top-50 start-50 translate-middle text-center text-white z-2">
+         <h1 class="display-3 fw-bold mb-2  text-light-beige"> SOBRE A </h1>
+           <img src="../assets/images/icons/LogoLightBeige.svg" alt="BORA" class="img-fluid w-50 mb-4">
+            <div class="about-text-container mx-auto text-white-beige">
+                <p class="m-0 about-text text-light-beige">A BORA é uma marca portuguesa inspirada na ligação entre o mar, o skate e a cultura urbana.</p>
+                <p class="m-0 about-text text-light-beige">Nascida entre a costa atlântica e as ruas da cidade, procura representar um estilo de vida criativo e autêntico.</p>
+                <p class="m-0 about-text text-light-beige">As coleções combinam influências surf-skate com design contemporâneo e peças confortáveis para o dia a dia.</p>
+                <p class="m-0 about-text text-light-beige">Cada produto reflete a energia da comunidade que vive entre ondas, cidade e expressão artística.</p>
+                <p class="m-0 text-light-beige">Mais do que roupa, a BORA representa movimento, identidade e liberdade.</p>
+            </div>
+        </div>
+    </main>
+
     
     <!-- JS do Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
