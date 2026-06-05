@@ -12,66 +12,118 @@
 
 <body>
 
-    <main class="checkout-page">
+    <main class="checkout-page min-vh-100 position-relative overflow-hidden bg-white-beige">
 
-        <img src="/assets/images/banners/Fundo Log in.png" alt="Fundo" class="checkout-bg">
+        <img src="../BORA/assets/images/banners/Fundo Log in.png" alt="Fundo" class="checkout-bg position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
 
-        <section class="checkout-box">
+        <section class="checkout-box min-vh-100 mx-auto position-relative bg-white-beige">
 
-            <img src="/assets/images/icons/LogoCharcoal.svg" alt="Logótipo Bora" class="checkout-logo pt-4">
+            <img src="../BORA/assets/images/icons/LogoCharcoal.svg" alt="Logótipo Bora" class="checkout-logo d-block mx-auto">
 
-            <h1 class="checkout-title">
+            <h1 class="checkout-title text-center fw-bold">
                 CHECKOUT
             </h1>
 
-            <form class="checkout-form">
+            <form class="checkout-form mx-auto px-3 px-md-0">
 
                 <div class="checkout-section">
-                    <h2>DETALHES DE ENVIO</h2>
+                    <h2 class="fw-normal">
+                        DETALHES DE ENVIO
+                    </h2>
 
-                    <input type="text" class="form-control mb-2" placeholder="Linha de morada 1 *" required>
-                    <input type="text" class="form-control mb-2" placeholder="Linha de morada 2">
-                    <input type="text" class="form-control mb-2" placeholder="Código Postal *" required>
-                    <input type="text" class="form-control" placeholder="Cidade *" required>
+                    <input type="text"
+                           class="form-control rounded-0 bg-transparent mb-2"
+                           placeholder="Linha de morada 1 *"
+                           required>
+
+                    <input type="text"
+                           class="form-control rounded-0 bg-transparent mb-2"
+                           placeholder="Linha de morada 2">
+
+                    <input type="text"
+                           class="form-control rounded-0 bg-transparent mb-2"
+                           placeholder="Código Postal *"
+                           required>
+
+                    <input type="text"
+                           class="form-control rounded-0 bg-transparent"
+                           placeholder="Cidade *"
+                           required>
                 </div>
 
                 <div class="checkout-section">
-                    <h2>PAGAMENTO</h2>
+                    <h2 class="fw-normal">
+                        PAGAMENTO
+                    </h2>
 
-                    <input type="text" class="form-control mb-2" placeholder="Nome *" required>
-                    <input type="text" class="form-control mb-2" placeholder="Número do cartão *" required>
-                    <input type="text" class="form-control mb-2" placeholder="Data de expiração (MM/AA) *" required>
-                    <input type="text" class="form-control" placeholder="Código de segurança (CVC) *" required>
+                    <input type="text"
+                           class="form-control rounded-0 bg-transparent mb-2"
+                           placeholder="Nome *"
+                           required>
+
+                    <input type="text"
+                           class="form-control rounded-0 bg-transparent mb-2"
+                           placeholder="Número do cartão *"
+                           required>
+
+                    <input type="text"
+                           class="form-control rounded-0 bg-transparent mb-2"
+                           placeholder="Data de expiração (MM/AA) *"
+                           required>
+
+                    <input type="text"
+                           class="form-control rounded-0 bg-transparent"
+                           placeholder="Código de segurança (CVC) *"
+                           required>
                 </div>
 
-                <div class="checkout-section checkout-personal">
-                    <h2>INFORMAÇÕES PESSOAIS</h2>
+                <div class="checkout-section">
+                    <h2 class="fw-normal">
+                        INFORMAÇÕES PESSOAIS
+                    </h2>
 
                     <div class="form-check mb-2">
-                        <input class="form-check-input" type="checkbox" id="accountData">
+                        <input class="form-check-input rounded-0"
+                               type="checkbox"
+                               id="accountData">
+
                         <label class="form-check-label" for="accountData">
                             Usar dados da conta
                         </label>
                     </div>
 
-                    <input type="email" class="form-control mb-2" placeholder="E-mail *" required>
-                    <input type="tel" class="form-control" placeholder="Telefone">
+                    <input type="email"
+                           class="form-control rounded-0 bg-transparent mb-2"
+                           placeholder="E-mail *"
+                           required>
+
+                    <input type="tel"
+                           class="form-control rounded-0 bg-transparent"
+                           placeholder="Telefone">
                 </div>
 
             </form>
 
-            <div class="checkout-summary">
+            <div class="checkout-summary bg-charcoal text-white-beige">
 
-                <div class="checkout-summary-top">
+                <div class="checkout-summary-top d-flex justify-content-between align-items-start">
                     <div>
-                        <h3>SUBTOTAL</h3>
-                        <p>IVA ÍNCLUIDO</p>
+                        <h3 class="fw-bold m-0">
+                            SUBTOTAL
+                        </h3>
+
+                        <p class="m-0">
+                            IVA ÍNCLUIDO
+                        </p>
                     </div>
 
-                    <strong>19,99€</strong>
+                    <strong>
+                        19,99€
+                    </strong>
                 </div>
 
-                <button type="submit" class="checkout-btn">
+                <button type="submit"
+                        class="checkout-btn d-block mx-auto bg-transparent text-white-beige">
                     Confirmar Pagamento
                 </button>
 
