@@ -1,11 +1,739 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <title> BORA -  </title>
+</head>
+
+<body class="bg-white-beige">
+
+    <header>
+        <nav class="navbar navbar-expand-md py-0 custom-navbar-height">
+            <div class="container-fluid">
+
+                <!-- Botão que abre o menu -->
+                <button 
+                    class="menu-button border-0 bg-transparent p-0 menu-icons-img" 
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#menuOffcanvas"
+                    aria-controls="menuOffcanvas"
+                    aria-label="Abrir menu">
+                    <img src="assets/images/icons/Menu Icon.svg" alt="Menu">
+                </button>
+
+                <!-- Links desktop -->
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav">
+                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-2 custom-nav-link" href="#">MULHER</a></li>
+                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-2 custom-nav-link" href="#">HOMEM</a></li>
+                        <li class="nav-item menu-icons-img"><a class="nav-link px-md-2 custom-nav-link" href="#">CRIANÇA</a></li>
+                    </ul>
+                </div>
+
+                <!-- Logo centro -->
+                <div class="bora_icon navbar-brand position-absolute start-50 translate-middle-x m-0 p-0">
+                    <a class="navbar-brand me-0" href="index-A.html">
+                        <img class="menu-icons-img" src="assets/images/icons/LogoLightBeige.svg" alt="Logo">
+                    </a>
+                </div>
+
+                <!-- Ícones direita -->
+                <div class="d-flex align-items-center">
+                    <a class="pe-2" href="#">
+                        <img class="menu-icons-img" src="assets/images/icons/Search Icon.svg" alt="Pesquisar">
+                    </a>
+
+                    <!-- Botão que abre o carrinho -->
+                    <button 
+                        class="cart-button ps-2 border-0 bg-transparent p-0 custom-bag-align menu-icons-img" 
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#cartOffcanvas"
+                        aria-controls="cartOffcanvas"
+                        aria-label="Abrir carrinho"
+                    >
+                        <img src="assets/images/icons/Bag icon.svg" alt="Carrinho">
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MENU OFFCANVAS -->
+    <div 
+        class="offcanvas offcanvas-start custom-offcanvas menu-offcanvas" 
+        tabindex="-1" 
+        id="menuOffcanvas"
+        aria-labelledby="menuOffcanvasLabel">
+        <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
+
+            <!-- Topo desktop -->
+            <div class="menu-top-desktop d-none d-md-flex align-items-center px-3">
+                <button class="border-0 bg-transparent p-0 me-3" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar menu">
+                    <img class="menu-icons-img" src="assets/images/icons/Menu Icon.svg" alt="Menu">
+                </button>
+
+                <nav class="d-flex align-items-center gap-3">
+                    <a class="menu-category nav-link text-black p-0" href="#">MULHER</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">HOMEM</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">CRIANÇA</a>
+                </nav>
+            </div>
+
+            <!-- Topo mobile -->
+            <div class="d-md-none">
+                <div class="position-relative d-flex align-items-center px-3 custom-mobile-top-height">
+                    <button class="border-0 bg-transparent p-0" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar menu">
+                        <img class="menu-icons-img" src="assets/images/icons/Menu Icon.svg" alt="Menu">
+                    </button>
+
+                    <a class="position-absolute start-50 translate-middle-x custom-mobile-logo" href="#">
+                        <img class="menu-icons-img" src="assets/images/icons/LogoLightBeige.svg" alt="Logo">
+                    </a>
+
+                    <div class="d-flex align-items-center ms-auto">
+                        <a class="px-2" href="#">
+                            <img class="menu-icons-img" src="assets/images/icons/Search Icon.svg" alt="Pesquisar">
+                        </a>
+                        <button class="px-2 border-0 bg-transparent p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Abrir carrinho">
+                            <img class="menu-icons-img" src="assets/images/icons/Bag icon.svg" alt="Carrinho">
+                        </button>
+                    </div>
+                </div>
+
+                <nav class="d-flex justify-content-center gap-4 pt-2 pb-4">
+                    <a class="menu-category nav-link text-black p-0" href="#">MULHER</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">HOMEM</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">CRIANÇA</a>
+                </nav>
+            </div>
+
+            <!-- Conteúdo do menu -->
+            <div class="menu-content px-4 pt-4 pt-md-5">
+                <div class="d-flex flex-column gap-2 menu-links-font">
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Novidades</a>
+                </div>
+            </div>
+
+            <div class="menu-content px-4 pt-4 pt-md-5">
+                <div class="d-flex flex-column gap-2 menu-links-font">
+                    <a class="text-danger text-decoration-none hover-underline fw-semibold" href="#">Promoções</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">SEA BREEZE Coleção</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Bestsellers</a>
+                </div>
+
+                <div class="d-flex flex-column gap-2 menu-links-font mt-4 pt-2">
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Roupa</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Roupa Interior</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Calçado</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Acessórios</a>
+                </div>
+            </div>
+
+            <!-- Links de baixo -->
+            <div class="mt-auto px-4 pb-4 d-flex flex-column gap-1 menu-bottom-font">
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="assets/images/icons/User.svg" alt=""> </span>Login / Registar-me</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="assets/images/icons/Heart.svg" alt=""> </span>Favoritos</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="assets/images/icons/Mail.svg" alt=""> </span>Newsletter</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="assets/images/icons/Message square.svg" alt=""> </span>Contacte-nos</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="assets/images/icons/Moon.svg" alt=""> </span>Tema: Claro</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="assets/images/icons/Globe.svg" alt=""> </span>Idioma: Português</a>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- CARRINHO OFFCANVAS -->
+    <div 
+        class="offcanvas offcanvas-end custom-offcanvas cart-offcanvas" 
+        tabindex="-1" 
+        id="cartOffcanvas"
+        aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
+
+            <!-- Topo do carrinho -->
+            <div class="d-flex align-items-center justify-content-between px-4 custom-cart-top-height">
+                <h2 id="cartOffcanvasLabel" class="m-0 text-black fw-normal cart-title-font">O seu cesto</h2>
+                <button class="border-0 bg-transparent p-0 text-black lh-1 custom-close-size" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar carrinho">×</button>
+            </div>
+
+            <!-- Cesto vazio -->
+            <div class="text-center pt-5 mt-2 mt-md-0">
+                <img class="menu-icons-img mb-3 custom-cart-bag-size" src="assets/images/icons/Bag icon.svg" alt="Cesto">
+                <p class="m-0 text-black fs-6">O seu cesto está vazio</p>
+                <a href="#" class="d-inline-block mt-1 text-black text-decoration-underline custom-continue-size">Continuar a comprar</a>
+            </div>
+
+            <!-- Login -->
+            <div class="text-center mt-5 pt-3 pt-md-4">
+                <p class="m-0 mb-1 text-black fs-6">Já tem conta?</p>
+                <span class="text-black custom-login-subsize">
+                    <a class="text-black text-decoration-underline" href="#">Inicie sessão</a> e não perca nenhuma oferta.
+                </span>
+            </div>
+
+            <!-- Produtos recomendados -->
+            <div class="mt-auto px-4 pb-4">
+                <p class="m-0 mb-3 text-black custom-recommended-title-size">Recomendado para si</p>
+
+                <div class="row">
+                    <div class="col-6">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="overflow-hidden bg-secondary-subtle">
+                                <img src="../assets/images/products/cupro-puff-leg-pants-space-black.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Item de Roupa</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">35,00 €</p>
+                                </div>
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="overflow-hidden bg-secondary-subtle">
+                                <img src="../assets/images/products/cupro-puff-leg-pants-space-black.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Item de Roupa</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">35,00 €</p>
+                                </div>
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <main class="container-fluid mb-5 mt-4 ">
+        <!-- Antes dos produtos -->
+        <section class="row g-4 justify-content-center align-items-center my-md-6 p-0">
+
+            <!-- IMG-PRODUTO -->
+            <div class="col-lg-6 col-xxl-4 col-12 g-0 p-lg-4">
+
+                <!-- CARROSSEL -->
+                <div id="productCarousel" class="carousel slide container-flu hidden bg-secondary-subtle" data-bs-ride="false">
+                    <!-- Indicadores -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active"></button>
+
+                        <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1"></button>
+
+                        <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2"></button>
+
+                        <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="3"></button>
+                    </div>
+
+                    <!-- Imagens -->
+                    <div class="carousel-inner h-100">
+
+                        <div class="carousel-item active h-100">
+                            <img src="assets/images/products/produto especifico/1.webp" class="card-img-top rounded-0 img-produto h-100 d-block w-100" alt="Item de Roupa">
+                        </div>
+
+                        <div class="carousel-item active h-100">
+                            <img src="assets/images/products/produto especifico/2.png" class="card-img-top rounded-0 img-produto h-100 d-block w-100" alt="Item de Roupa">
+                        </div>
+
+                        <div class="carousel-item active h-100">
+                            <img src="assets/images/products/produto especifico/3.png" class="card-img-top rounded-0 img-produto h-100 d-block w-100" alt="Item de Roupa">
+                        </div>
+
+                        <div class="carousel-item active h-100">
+                            <img src="assets/images/products/produto especifico/4.png" class="card-img-top rounded-0 img-produto h-100 d-block w-100" alt="Item de Roupa">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                </div>
+
+            </div>
+            <!-- DIREITA-PRODUTO -->
+            <div class="col-lg-6 col-xxl-4 col-12 align-self-start">
+
+                <!-- NOME-PRODUTO -->
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <h3 class="card-title mb-1 text-dark fw-semibold">Sweatshirt Waves</h3>
+                        <p class="card-text fs-4 fw-bold m-0 text-dark">39,99 €</p>
+                    </div>
+                    <div class="mt-1">
+                        <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                        <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="30" height="30">
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- FORM-PRODUTO -->
+                <div>
+                    <form>
+                        <div class="mb-3">
+                        <label for="color" class="form-label">Cor</label>
+                        <select id="color"class="form-select rounded-0 border-dark bg-transparent">
+                            <option selected>Escolha a cor</option>
+                            <option value="bege">Bege</option>
+                            <option value="preto">Preto</option>
+                            <option value="azul">Azul</option>
+                            </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="size" class="form-label">Tamanho</label>
+                                <select id="size" class="form-select rounded-0 border-dark bg-transparent">
+                                    <option selected>Escolha o tamanho</option>
+                                    <option value="xs">XS</option>
+                                    <option value="s">S</option>
+                                    <option value="m">M</option>
+                                    <option value="l">L</option>
+                                    <option value="xl">XL</option>
+                                </select>
+                                <a href="#" class="small text-muted">Qual é o meu tamanho?</a>
+                            </div>
+
+                            <div class="row g-0 mb-4">
+                                <div class="col-6">
+                                <button type="button"class="btn btn-outline-dark rounded-0 w-100 py-2"> Experimentar Look </button>
+                                </div>
+                                <div class="col-6">
+                                <button type="submit" class="btn btn-dark rounded-0 w-100 py-2"> Adicionar ao cesto </button>
+                                </div>
+                            </div>
+                    </form>
+
+                    <div class="mb-4">
+                    <h2 class="h6 text-uppercase mb-3"> Descrição </h2>
+                    <p class="small mb-0">Sweatshirt oversized inspirada na cultura surf e no estilo de vida costeiro português. Interior macio e design confortável para uso diário.
+                    </p>
+                    </div>
+                    <div class="mb-5"><h2 class="h6 text-uppercase mb-2"> Composição </h2>
+                        <ul class="list-unstyled small mb-0">
+                            <li>80% algodão</li>
+                            <li>20% poliéster reciclado</li>
+                            <li>Interior cardado suave.</li>
+                            <li>Produzido em Portugal.</li>
+                        </ul>
+                    </div>
+                    <div class="small">
+                    <p class="mb-0"> <strong>Ref.</strong> 37297190 238</p>
+                    <p class="mb-0"> <strong>Altura Modelo:</strong> 1,63m - Veste: Tamanho S </p>
+                    </div>
+                </div>
+            </div>
+        </section>    
+
+        <!-- Produtos -->
+        <p class="ps-2 mb-0">Complete o seu look </p>
+        <section class="col-12"> <!-- LINHA 1 em DESKTOP -->
+            <div class="p-2 h-100">
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="col-12"><!-- LINHA 2 em DESKTOP -->
+            <div class="p-2 h-100">
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="col-12"><!-- LINHA 3 em DESKTOP -->
+            <div class="p-2 h-100">
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                    <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="col-12"><!-- LINHA 4 em DESKTOP -->
+            <div class="p-2 h-100">
+                <div class="row g-3">
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                </div>
+
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!--Carregar mais-->
+        <section>
+            <div class="text-center text-dark mt-4">
+                <a class="text-black text-decoration-none hover-underline" href="#"> Carregar mais</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-bora">
+        <div class="container-fluid footer-container">
+
+            <div class="footer-left">
+                <a href="#">
+                    <img src="assets/images/icons/LogoWhiteBeige.svg"
+                         alt="BORA"
+                         class="footer-logo">
+                </a>
+
+                <div class="footer-text">
+                    <p class="fw-bold">All rights reserved</p>
+                    <p>Copyright</p>
+                </div>
+            </div>
+
+            <div class="footer-right">
+                <div class="footer-icons">
+                    <a href="#">
+                        <img src="assets/images/icons/X Logo.svg" alt="X">
+                    </a>
+
+                    <a href="#">
+                        <img src="assets/images/icons/Logo Instagram.svg" alt="Instagram">
+                    </a>
+
+                    <a href="#">
+                        <img src="assets/images/icons/Logo Youtube.svg" alt="Youtube">
+                    </a>
+
+                    <a href="#">
+                        <img src="assets/images/icons/LinkedIn.svg" alt="LinkedIn">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
