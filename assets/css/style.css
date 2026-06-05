@@ -540,90 +540,38 @@ body {
 ========================================================================== 
 */
 
-.footer-bora {
-    background: #1f1f1f;
-    padding: 38px 30px 55px;
-}
-
-.footer-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-}
-
-.footer-left {
-    display: flex;
-    flex-direction: column;
-}
-
-.footer-logo {
-    width: 105px;
-    margin-bottom: 75px;
-}
-
-.footer-text {
-    color: white;
-}
-
-.footer-text p {
-    margin: 0;
-    font-size: 14px;
-}
-
-.footer-text p:first-child {
-    margin-bottom: 12px;
-}
-
-.footer-icons {
-    display: flex;
-    gap: 18px;
-    align-items: center;
-}
-
-.footer-icons img {
-    width: 22px;
-    height: 22px;
-    object-fit: contain;
-}
-
 @media (max-width: 768px) {
 
-    .footer-bora {
-        padding: 28px 16px 35px;
+    footer {
+        padding: 28px 16px 35px !important;
     }
 
-    .footer-logo {
-        width: 78px;
-        margin-bottom: 45px;
+    footer img[alt="BORA"] {
+        width: 78px !important;
     }
 
-    .footer-icons {
-        gap: 12px;
+    footer .gap-3 {
+        gap: 12px !important;
     }
 
-    .footer-icons img {
+    footer .gap-3 img {
         width: 18px;
         height: 18px;
     }
 
-    .footer-text p {
+    footer .small {
         font-size: 11px;
+    }
+
+    footer .mb-5 {
+        margin-bottom: 45px !important;
     }
 }
 
+/*LOGIN*/
 
-
-/* LOGIN */
-
-.login-bg {
-    display: none;
-    z-index: 1;
-}
-
-.login-box {
+.login-wrapper {
     max-width: 390px;
-    padding-top: 20px;
-    z-index: 2;
 }
 
 .login-logo {
@@ -631,78 +579,32 @@ body {
     margin: 20px auto 60px;
 }
 
-.login-tabs {
-    margin-bottom: 45px;
-}
-
-.login-tabs a {
+.login-link {
     font-size: 18px;
-}
-
-.login-tabs .active {
-    text-decoration: underline !important;
     text-underline-offset: 6px;
 }
 
-.login-form .form-control {
+.login-input,
+.login-btn,
+.social-btn {
     height: 46px;
-    border: 1px solid var(--bs-light-charcoal);
 }
 
 .login-form .form-control:focus {
-    box-shadow: none;
     border-color: var(--bs-charcoal);
 }
 
-.forgot-password {
-    font-size: 13px;
-    margin-bottom: 15px;
-}
-
-.login-form .form-check-input {
-    border: 1px solid var(--bs-charcoal);
-}
-
-.login-btn {
-    height: 46px;
-    background-color: var(--bs-charcoal);
-    color: white;
-}
-
+.social-btn:hover,
 .login-btn:hover {
-    background-color: var(--bs-charcoal);
-    color: white;
-}
-
-.social-btn {
-    height: 46px;
-    border: 1px solid var(--bs-charcoal);
-    background-color: transparent;
-    color: var(--bs-charcoal);
-    font-size: 18px;
-    gap: 10px;
-}
-
-.social-btn:hover {
-    background-color: transparent;
-    color: var(--bs-charcoal);
-}
-
-.social-icon {
-    width: 18px;
-    height: 18px;
-    object-fit: contain;
+    color: inherit;
+    background-color: inherit;
 }
 
 @media (min-width: 768px) {
 
-    .login-bg {
-        display: block;
-    }
-
-    .login-box {
+    .login-wrapper {
         max-width: 700px;
-        padding-top: 55px;
+        padding-top: 55px !important;
     }
 
     .login-logo {
@@ -719,11 +621,7 @@ body {
 
 /* CHECKOUT */
 
-.checkout-bg {
-    display: none;
-}
-
-.checkout-box {
+.checkout-wrapper {
     max-width: 390px;
     padding-top: 20px;
     z-index: 2;
@@ -743,45 +641,29 @@ body {
     max-width: 440px;
 }
 
-.checkout-section {
-    margin-bottom: 50px;
-}
-
-.checkout-section h2 {
+.checkout-subtitle {
     font-size: 16px;
-    margin-bottom: 16px;
 }
 
-.checkout-form .form-control {
+.checkout-input,
+.checkout-btn {
     height: 46px;
+}
+
+.checkout-input {
     border-color: var(--bs-light-charcoal);
     font-size: 15px;
 }
 
 .checkout-form .form-control:focus {
-    box-shadow: none;
     border-color: var(--bs-charcoal);
 }
 
-.checkout-summary {
-    padding: 20px 16px 36px;
-}
-
-.checkout-summary-top {
-    margin-bottom: 40px;
-}
-
-.checkout-summary h3,
-.checkout-summary strong {
+.checkout-price-title {
     font-size: 20px;
 }
 
-.checkout-summary p {
-    font-size: 12px;
-}
-
 .checkout-btn {
-    height: 46px;
     font-size: 16px;
 }
 
@@ -792,11 +674,7 @@ body {
 
 @media (min-width: 768px) {
 
-    .checkout-bg {
-        display: block;
-    }
-
-    .checkout-box {
+    .checkout-wrapper {
         max-width: 700px;
     }
 
@@ -806,7 +684,8 @@ body {
     }
 
     .checkout-summary {
-        padding: 20px 113px 36px;
+        padding-left: 113px !important;
+        padding-right: 113px !important;
     }
 
     .checkout-btn {
