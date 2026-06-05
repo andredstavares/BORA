@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>Home | BORA</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,8 +73,7 @@
         class="offcanvas offcanvas-start custom-offcanvas menu-offcanvas" 
         tabindex="-1" 
         id="menuOffcanvas"
-        aria-labelledby="menuOffcanvasLabel"
-    >
+        aria-labelledby="menuOffcanvasLabel">
         <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
 
             <!-- Topo desktop -->
@@ -159,8 +158,7 @@
         class="offcanvas offcanvas-end custom-offcanvas cart-offcanvas" 
         tabindex="-1" 
         id="cartOffcanvas"
-        aria-labelledby="cartOffcanvasLabel"
-    >
+        aria-labelledby="cartOffcanvasLabel">
         <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
 
             <!-- Topo do carrinho -->
@@ -317,18 +315,23 @@
                             <div class="row g-3">
                                 
                                 <div class="col-6 col-md-3">
-                                    <a href="product-F.html" class="text-decoration-none text-dark d-block">
-                                        <div class="ratio ratio-1x1 mb-2">
-                                            <img src="assets/images/products/organic-wave-quadrado.jpg" class="img-fluid mb-2" style="object-fit: cover;" alt="sweatshirt">
-                                        </div>
-                                        <div class="d-flex justify-content-between align-items-start">
-                                            <div>
-                                                <h4 class="small mb-1 text-truncate">Sweatshirt Waves</h4>
-                                                <span class="fw-bold fs-6">34,99 €</span>
+                                    <a class="text-decoration-none" href="product-F.html">
+                                        <div class="card border-0 bg-transparent h-100">
+                                            <div class="produto-img-box overflow-hidden bg-secondary-subtle">
+                                                <img src="assets/images/products/organic-wave-retangulo.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
                                             </div>
-                                            <button class="btn p-0 border-0 text-muted"><img src="assets/images/icons/Heart.svg" alt="heart" class=""></button>
-                                        </div>
-                                    </a>
+
+                                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                                <div>
+                                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Sweatshirt Waves</h4>
+                                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">39,99 €</p>
+                                                </div>
+
+                                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                                </button>
+                                            </div>
+                                        </div></a>
                                 </div>
         
                                 <div class="col-6 col-md-3">
@@ -390,44 +393,57 @@
         </section>
     </main>
 
-    <footer class="footer-bora">
-        <div class="container-fluid footer-container">
+    <footer class="bg-dark pt-5 px-4 pb-5">
+            <div class="container-fluid d-flex justify-content-between align-items-start">
 
-            <div class="footer-left">
-                <a href="#">
-                    <img src="../assets/images/icons/LogoWhiteBeige.svg"
-                         alt="BORA"
-                         class="footer-logo">
-                </a>
+                <div class="d-flex flex-column">
+                    
+                    <a href="#" class="d-inline-block mb-5">
+                        <img src="../assets/images/icons/LogoWhiteBeige.svg"
+                            alt="BORA"
+                            style="width: 105px;">
+                    </a>
 
-                <div class="footer-text">
-                    <p class="fw-bold">All rights reserved</p>
-                    <p>Copyright</p>
+                    <div class="text-white small">
+                        <p class="fw-bold mb-2">All rights reserved</p>
+                        <p class="mb-0">Copyright</p>
+                    </div>
+
+                </div>
+
+                <div class="d-flex gap-3 align-items-center">
+
+                    <a href="#">
+                        <img src="../assets/images/icons/X Logo.svg"
+                            alt="X"
+                            width="22"
+                            height="22">
+                    </a>
+
+                    <a href="#">
+                        <img src="../assets/images/icons/Logo Instagram.svg"
+                            alt="Instagram"
+                            width="22"
+                            height="22">
+                    </a>
+
+                    <a href="#">
+                        <img src="../assets/images/icons/Logo Youtube.svg"
+                            alt="Youtube"
+                            width="22"
+                            height="22">
+                    </a>
+
+                    <a href="#">
+                        <img src="../assets/images/icons/LinkedIn.svg"
+                            alt="LinkedIn"
+                            width="22"
+                            height="22">
+                    </a>
+
                 </div>
             </div>
-
-            <div class="footer-right">
-                <div class="footer-icons">
-                    <a href="#">
-                        <img src="../assets/images/icons/X Logo.svg" alt="X">
-                    </a>
-
-                    <a href="#">
-                        <img src="../assets/images/icons/Logo Instagram.svg" alt="Instagram">
-                    </a>
-
-                    <a href="#">
-                        <img src="../assets/images/icons/Logo Youtube.svg" alt="Youtube">
-                    </a>
-
-                    <a href="#">
-                        <img src="../assets/images/icons/LinkedIn.svg" alt="LinkedIn">
-                    </a>
-                </div>
-            </div>
-
-        </div>
-    </footer>
+        </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
