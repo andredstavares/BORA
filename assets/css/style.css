@@ -425,6 +425,90 @@ body {
     max-width: 1100px;
 }
 
+/* ==========================================================================
+   SECÇÃO DE CONFIRMAÇÃO DE ENCOMENDA (.conf-page)
+   ========================================================================== */
+
+.conf-page {
+    min-height: 100svh;
+    padding-top: 7rem;
+    padding-bottom: 3rem;
+    isolation: isolate;
+}
+
+/* Imagem de fundo com blur e correção de escala */
+.conf-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../images/confirmação/zfZfuze-503629656.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(4px);
+    transform: scale(1.04);
+    z-index: -2;
+}
+
+/* Overlay escuro para contraste */
+.conf-page::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.35);
+    z-index: -1;
+}
+
+/* Caixa de conteúdo centralizado */
+.conf-container {
+    max-width: 500px;
+}
+
+/* Ajuste e centralização do Logo BORA gigante do Figma */
+.conf-logo-box {
+    width: 210px;
+    margin-bottom: 1.5rem;
+}
+
+/* Tipografia específica da avaliação */
+.conf-page .spec-title {
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+/* Caixa Retângulo 65 com texto todo preto */
+.conf-details-box {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0px !important; /* Estilo reto da marca */
+}
+
+/* Cor creme definida pelo Filipe para o destaque de 15% */
+.conf-highlight {
+    color: #FFEECC !important;
+    font-weight: 600;
+}
+
+/* Botão Preto Sólido Isolado */
+.conf-btn {
+    background-color: #000000 !important;
+    border: none !important;
+    color: #FFFFFF !important;
+    font-size: 14px;
+    width: 100%;
+    max-width: 420px;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease;
+}
+
+.conf-btn:hover {
+    background-color: #1a1a1a !important;
+}
+
 /* 
 ==========================================================================
 ==========================================================================
