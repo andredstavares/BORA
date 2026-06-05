@@ -725,6 +725,7 @@ body {
 
 .checkout-box {
     max-width: 390px;
+    padding-top: 20px;
     z-index: 2;
 }
 
