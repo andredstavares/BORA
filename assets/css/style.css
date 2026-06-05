@@ -482,7 +482,7 @@ body {
     width: 100%;
     max-width: 420px;
     border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 0px !important; /* Estilo reto da marca */
+    border-radius: 8px !important; 
 }
 
 /* Cor creme para o destaque de 15% */
