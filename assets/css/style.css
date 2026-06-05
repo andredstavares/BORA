@@ -367,7 +367,7 @@ body {
     aspect-ratio: 3 / 4;
 }
 
-/* NOVA CLASSE ISOLADA: Formato retangular para o card com texto por cima (Figma Match) */
+/* NOVA CLASSE ISOLADA: Formato retangular para o card com texto por cima */
 .card-banner-v1 {
     aspect-ratio: 3 / 4 !important;
 }
@@ -423,6 +423,88 @@ body {
 .about-text { 
     font-size: 15px;
     max-width: 1100px;
+}
+
+/*Confirmação*/
+
+.conf-page {
+    min-height: 100svh;
+    padding-top: 7rem;
+    padding-bottom: 3rem;
+    isolation: isolate;
+}
+
+/* Imagem de fundo com blur e correção de escala */
+.conf-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../images/confirmação/zfZfuze-503629656.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(4px);
+    transform: scale(1.04);
+    z-index: -2;
+}
+
+/* Overlay escuro para contraste */
+.conf-page::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.35);
+    z-index: -1;
+}
+
+/* Caixa de conteúdo centralizado */
+.conf-container {
+    max-width: 500px;
+}
+
+/* Logo BORA */
+.conf-logo-box {
+    width: 210px;
+    margin-bottom: 1.5rem;
+}
+
+/* Tipografia */
+.conf-page .spec-title {
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+/* Caixa Retângulo */
+.conf-details-box {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0px !important; /* Estilo reto da marca */
+}
+
+/* Cor creme para o destaque de 15% */
+.conf-highlight {
+    color: #FFEECC !important;
+    font-weight: 600;
+}
+
+/* Botão Preto Sólido Isolado */
+.conf-btn {
+    background-color: #000000 !important;
+    border: none !important;
+    color: #FFFFFF !important;
+    font-size: 14px;
+    width: 100%;
+    max-width: 420px;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease;
+}
+
+.conf-btn:hover {
+    background-color: #1a1a1a !important;
 }
 
 /* 
@@ -664,6 +746,167 @@ body {
 
     .login-form {
         width: 465px;
+        margin: 0 auto;
+    }
+}
+
+
+
+/* CHECKOUT */
+
+.checkout-page {
+    min-height: 100vh;
+    background-color: var(--bs-white-beige);
+    position: relative;
+    overflow: hidden;
+}
+
+.checkout-bg {
+    display: none;
+}
+
+.checkout-box {
+    width: 100%;
+    max-width: 390px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background-color: var(--bs-white-beige);
+    position: relative;
+    z-index: 2;
+}
+
+.checkout-logo {
+    display: block;
+    width: 110px;
+    margin: 20px auto 55px;
+}
+
+.checkout-title {
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 62px;
+}
+
+.checkout-form {
+    padding: 0 16px;
+}
+
+.checkout-section {
+    margin-bottom: 50px;
+}
+
+.checkout-section h2 {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.checkout-form .form-control {
+    height: 46px;
+    border-radius: 0;
+    border: 1px solid var(--bs-light-charcoal);
+    background-color: transparent;
+    font-size: 15px;
+}
+
+.checkout-form .form-control:focus {
+    box-shadow: none;
+    border-color: var(--bs-charcoal);
+    background-color: transparent;
+}
+
+.checkout-form .form-check-input {
+    border-radius: 0;
+    border: 1px solid var(--bs-charcoal);
+}
+
+.checkout-summary {
+    background-color: var(--bs-charcoal);
+    color: var(--bs-white-beige);
+    padding: 20px 16px 36px;
+}
+
+.checkout-summary-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.checkout-summary h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.checkout-summary p {
+    font-size: 12px;
+    margin: 2px 0 0;
+}
+
+.checkout-summary strong {
+    font-size: 20px;
+}
+
+.checkout-btn {
+    width: 100%;
+    height: 46px;
+    border: 1px solid var(--bs-white-beige);
+    background-color: transparent;
+    color: var(--bs-white-beige);
+    font-size: 16px;
+}
+
+.checkout-btn:hover {
+    background-color: var(--bs-white-beige);
+    color: var(--bs-charcoal);
+}
+
+@media (min-width: 768px) {
+
+    .checkout-bg {
+        display: block;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+    }
+
+    .checkout-box {
+        max-width: 700px;
+        min-height: 100vh;
+    }
+
+    .checkout-logo {
+        width: 150px;
+        margin: 55px auto 35px;
+    }
+
+    .checkout-title {
+        margin-bottom: 62px;
+    }
+
+    .checkout-form {
+        width: 440px;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .checkout-section {
+        margin-bottom: 48px;
+    }
+
+    .checkout-summary {
+        width: 100%;
+        padding: 20px 113px 36px;
+    }
+
+    .checkout-btn {
+        width: 440px;
+        display: block;
         margin: 0 auto;
     }
 }

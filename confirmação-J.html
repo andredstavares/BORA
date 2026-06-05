@@ -1,11 +1,267 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <!-- Google Fonts - Importação da Fonte Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link class="bootstrap-css" rel="stylesheet" href="../bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <title> Confirmação - BORA </title>
 </head>
-<body>
-    
+
+<body class="bg-transparent">
+    <header>
+        <nav class="navbar navbar-expand-md custom-navbar-height position-absolute top-0 start-0 w-100 z-3 bg-transpa">
+            <div class="container-fluid">
+
+                <!-- Botão que abre o menu -->
+                <button 
+                    class="menu-button border-0 bg-transparent p-0" 
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#menuOffcanvas"
+                    aria-controls="menuOffcanvas"
+                    aria-label="Abrir menu">
+                    <img src="../assets/images/icons/Menu Icon.svg" alt="Menu">
+                </button>
+
+                <!-- Links desktop -->
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link px-md-2 custom-nav-link" href="#">MULHER</a></li>
+                        <li class="nav-item"><a class="nav-link px-md-2 custom-nav-link" href="#">HOMEM</a></li>
+                        <li class="nav-item"><a class="nav-link px-md-2 custom-nav-link" href="#">CRIANÇA</a></li>
+                    </ul>
+                </div>
+
+                <!-- Logo centro -->
+                <div class="bora_icon navbar-brand position-absolute start-50 translate-middle-x m-0 p-0">
+                    <a class="navbar-brand me-0" href="../index-A.html">
+                        <img src="../assets/images/icons/LogoLightBeige.svg" alt="Logo">
+                    </a>
+                </div>
+
+                <!-- Ícones direita -->
+                <div class="d-flex justify-content-end align-items-center">
+                    <a class="pe-2" href="#">
+                        <img src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
+                    </a>
+
+                    <!-- Botão que abre o carrinho -->
+                    <button 
+                        class="cart-button ps-2 border-0 bg-transparent p-0 custom-bag-align" 
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#cartOffcanvas"
+                        aria-controls="cartOffcanvas"
+                        aria-label="Abrir carrinho">
+                        <img src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- MENU OFFCANVAS -->
+    <div 
+        class="offcanvas offcanvas-start custom-offcanvas menu-offcanvas" 
+        tabindex="-1" 
+        id="menuOffcanvas"
+        aria-labelledby="menuOffcanvasLabel">
+        <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
+
+            <!-- Topo desktop -->
+            <div class="menu-top-desktop d-none d-md-flex align-items-center px-3">
+                <button class="border-0 bg-transparent p-0 me-3" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar menu">
+                    <img class="menu-icons-img" src="../assets/images/icons/Menu Icon.svg" alt="Menu">
+                </button>
+
+                <nav class="d-flex align-items-center gap-3">
+                    <a class="menu-category nav-link text-black p-0" href="#">MULHER</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">HOMEM</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">CRIANÇA</a>
+                </nav>
+            </div>
+
+            <!-- Topo mobile -->
+            <div class="d-md-none">
+                <div class="position-relative d-flex align-items-center px-3 custom-mobile-top-height">
+                    <button class="border-0 bg-transparent p-0" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar menu">
+                        <img class="menu-icons-img" src="../assets/images/icons/Menu Icon.svg" alt="Menu">
+                    </button>
+
+                    <a class="position-absolute start-50 translate-middle-x custom-mobile-logo" href="#">
+                        <img class="menu-icons-img" src="../assets/images/icons/LogoLightBeige.svg" alt="Logo">
+                    </a>
+
+                    <div class="d-flex align-items-center ms-auto">
+                        <a class="px-2" href="#">
+                            <img class="menu-icons-img" src="../assets/images/icons/Search Icon.svg" alt="Pesquisar">
+                        </a>
+                        <button class="px-2 border-0 bg-transparent p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Abrir carrinho">
+                            <img class="menu-icons-img" src="../assets/images/icons/Bag icon.svg" alt="Carrinho">
+                        </button>
+                    </div>
+                </div>
+
+                <nav class="d-flex justify-content-center gap-4 pt-2 pb-4">
+                    <a class="menu-category nav-link text-black p-0" href="#">MULHER</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">HOMEM</a>
+                    <a class="menu-category nav-link text-black p-0" href="#">CRIANÇA</a>
+                </nav>
+            </div>
+
+            <!-- Conteúdo do menu -->
+            <div class="menu-content px-4 pt-4 pt-md-5">
+                <div class="d-flex flex-column gap-2 menu-links-font">
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="../category-F.html">Novidades</a>
+                </div>
+            </div>
+
+            <div class="menu-content px-4 pt-4 pt-md-5">
+                <div class="d-flex flex-column gap-2 menu-links-font">
+                    <a class="text-danger text-decoration-none hover-underline fw-semibold" href="#">Promoções</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">SEA BREEZE Coleção</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Bestsellers</a>
+                </div>
+
+                <div class="d-flex flex-column gap-2 menu-links-font mt-4 pt-2">
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Roupa</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Roupa Interior</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Calçado</a>
+                    <a class="text-black text-decoration-none hover-underline fw-semibold" href="#">Acessórios</a>
+                </div>
+            </div>
+
+            <!-- Links de baixo -->
+            <div class="mt-auto px-4 pb-4 d-flex flex-column gap-1 menu-bottom-font">
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/User.svg" alt=""> </span>Login / Registar-me</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Heart.svg" alt=""> </span>Favoritos</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Mail.svg" alt=""> </span>Newsletter</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Message square.svg" alt=""> </span>Contacte-nos</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Moon.svg" alt=""> </span>Tema: Claro</a>
+                <a class="text-black text-decoration-none hover-underline" href="#"><span> <img src="../assets/images/icons/Globe.svg" alt=""> </span>Idioma: Português</a>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- CARRINHO OFFCANVAS -->
+    <div 
+        class="offcanvas offcanvas-end custom-offcanvas cart-offcanvas" 
+        tabindex="-1" 
+        id="cartOffcanvas"
+        aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-body p-0 d-flex flex-column min-vh-100">
+
+            <!-- Topo do carrinho -->
+            <div class="d-flex align-items-center justify-content-between px-4 custom-cart-top-height">
+                <h2 id="cartOffcanvasLabel" class="m-0 text-black fw-normal cart-title-font">O seu cesto</h2>
+                <button class="border-0 bg-transparent p-0 text-black lh-1 custom-close-size" type="button" data-bs-dismiss="offcanvas" aria-label="Fechar carrinho">×</button>
+            </div>
+
+            <!-- Cesto vazio -->
+            <div class="text-center pt-5 mt-2 mt-md-0">
+                <img class="menu-icons-img mb-3 custom-cart-bag-size" src="../assets/images/icons/Bag icon.svg" alt="Cesto">
+                <p class="m-0 text-black fs-6">O seu cesto está vazio</p>
+                <a href="#" class="d-inline-block mt-1 text-black text-decoration-underline custom-continue-size">Continuar a comprar</a>
+            </div>
+
+            <!-- Login -->
+            <div class="text-center mt-5 pt-3 pt-md-4">
+                <p class="m-0 mb-1 text-black fs-6">Já tem conta?</p>
+                <span class="text-black custom-login-subsize">
+                    <a class="text-black text-decoration-underline" href="#">Inicie sessão</a> e não perca nenhuma oferta.
+                </span>
+            </div>
+
+            <!-- Produtos recomendados -->
+            <div class="mt-auto px-4 pb-4">
+                <p class="m-0 mb-3 text-black custom-recommended-title-size">Recomendado para si</p>
+
+                <div class="row">
+                    <div class="col-6">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="overflow-hidden bg-secondary-subtle">
+                                <img src="../assets/images/products/cupro-puff-leg-pants-space-black.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Item de Roupa</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">35,00 €</p>
+                                </div>
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6">
+                        <div class="card border-0 bg-transparent h-100">
+                            <div class="overflow-hidden bg-secondary-subtle">
+                                <img src="../assets/images/products/cupro-puff-leg-pants-space-black.webp" class="card-img-top rounded-0 img-produto" alt="Item de Roupa">
+                            </div>
+                            <div class="card-body px-1 py-3 d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="card-title h6 mb-1 text-dark fw-normal">Item de Roupa</h4>
+                                    <p class="card-text fs-5 fw-semibold m-0 text-dark">35,00 €</p>
+                                </div>
+                                <button class="fav-button border-0 bg-transparent p-0 custom-fav-align" type="button" aria-label="Adicionar aos favoritos">
+                                <img src="../assets/images/icons/Heart.svg" alt="Favoritos" width="18" height="18">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- SECÇÃO DE CONFIRMAÇÃO ISOLADA -->
+    <section class="conf-page d-flex align-items-center justify-content-center text-center position-relative overflow-hidden">
+        
+        <div class="conf-container container d-flex flex-column align-items-center px-3">
+            
+            <!-- Logo BORA central -->
+            <div class="conf-logo-box">
+                <img src="../assets/images/icons/LogoLightBeige.svg" alt="BORA" class="img-fluid w-100">
+            </div>
+
+            <!-- Títulos  -->
+            <div class="mb-4">
+                <h1 class="fw-bold text-uppercase mb-2 text-white spec-title">ORDEM CONFIRMADA</h1>
+                <p class="small mb-0 text-white">As tuas novas peças estão garantidas. Avisamos-te assim que forem enviadas.</p>
+            </div>
+
+            <!-- Retângulo  -->
+            <div class="conf-details-box p-4 mb-4 text-center">
+                <span class="d-block fw-semibold small mb-2 text-black">ORDER #BORA-8828</span>
+                <p class="mb-2 text-black small fw-medium">Recibo enviado por email.</p>
+                <p class="small mb-0 text-black opacity-75">
+                    Um <span class="conf-highlight">desconto de 15%</span> para o teu próximo fit está à tua espera na caixa de entrada.
+                </p>
+            </div>
+
+            <!-- Botão de Regresso -->
+            <a href="index-A.html" class="btn btn-dark rounded-0 py-3 text-uppercase fw-medium conf-btn">
+                Voltar a HOMEPAGE
+            </a>
+
+        </div>
+    </section>
+
+    <!-- JS do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
