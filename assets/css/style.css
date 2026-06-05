@@ -367,7 +367,7 @@ body {
     aspect-ratio: 3 / 4;
 }
 
-/* NOVA CLASSE ISOLADA: Formato retangular para o card com texto por cima (Figma Match) */
+/* NOVA CLASSE ISOLADA: Formato retangular para o card com texto por cima */
 .card-banner-v1 {
     aspect-ratio: 3 / 4 !important;
 }
@@ -425,9 +425,7 @@ body {
     max-width: 1100px;
 }
 
-/* ==========================================================================
-   SECÇÃO DE CONFIRMAÇÃO DE ENCOMENDA (.conf-page)
-   ========================================================================== */
+/*Confirmação*/
 
 .conf-page {
     min-height: 100svh;
@@ -464,19 +462,19 @@ body {
     max-width: 500px;
 }
 
-/* Ajuste e centralização do Logo BORA gigante do Figma */
+/* Logo BORA */
 .conf-logo-box {
     width: 210px;
     margin-bottom: 1.5rem;
 }
 
-/* Tipografia específica da avaliação */
+/* Tipografia */
 .conf-page .spec-title {
     font-size: 2rem;
     letter-spacing: 2px;
 }
 
-/* Caixa Retângulo 65 com texto todo preto */
+/* Caixa Retângulo */
 .conf-details-box {
     background-color: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(8px);
@@ -487,7 +485,7 @@ body {
     border-radius: 0px !important; /* Estilo reto da marca */
 }
 
-/* Cor creme definida pelo Filipe para o destaque de 15% */
+/* Cor creme para o destaque de 15% */
 .conf-highlight {
     color: #FFEECC !important;
     font-weight: 600;
