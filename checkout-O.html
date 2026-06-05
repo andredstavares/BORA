@@ -1,16 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Checkout </title>
+    <title>Checkout | Bora</title>
+
+    <link rel="stylesheet" href="bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body>
-    <header>
-        <nav>
-            
-        </nav>
-    </header>
-    
+
+    <main class="checkout-page">
+
+        <img src="images/banners/FundoLogin.png" alt="Fundo" class="checkout-bg">
+
+        <section class="checkout-box">
+
+            <img src="../assets/images/icons/LogoCharcoal.svg" alt="Logótipo Bora" class="checkout-logo">
+
+            <h1 class="checkout-title">
+                CHECKOUT
+            </h1>
+
+            <form class="checkout-form">
+
+                <div class="checkout-section">
+                    <h2>DETALHES DE ENVIO</h2>
+
+                    <input type="text" class="form-control mb-2" placeholder="Linha de morada 1 *" required>
+                    <input type="text" class="form-control mb-2" placeholder="Linha de morada 2">
+                    <input type="text" class="form-control mb-2" placeholder="Código Postal *" required>
+                    <input type="text" class="form-control" placeholder="Cidade *" required>
+                </div>
+
+                <div class="checkout-section">
+                    <h2>PAGAMENTO</h2>
+
+                    <input type="text" class="form-control mb-2" placeholder="Nome *" required>
+                    <input type="text" class="form-control mb-2" placeholder="Número do cartão *" required>
+                    <input type="text" class="form-control mb-2" placeholder="Data de expiração (MM/AA) *" required>
+                    <input type="text" class="form-control" placeholder="Código de segurança (CVC) *" required>
+                </div>
+
+                <div class="checkout-section checkout-personal">
+                    <h2>INFORMAÇÕES PESSOAIS</h2>
+
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" id="accountData">
+                        <label class="form-check-label" for="accountData">
+                            Usar dados da conta
+                        </label>
+                    </div>
+
+                    <input type="email" class="form-control mb-2" placeholder="E-mail *" required>
+                    <input type="tel" class="form-control" placeholder="Telefone">
+                </div>
+
+            </form>
+
+            <div class="checkout-summary">
+
+                <div class="checkout-summary-top">
+                    <div>
+                        <h3>SUBTOTAL</h3>
+                        <p>IVA ÍNCLUIDO</p>
+                    </div>
+
+                    <strong>19,99€</strong>
+                </div>
+
+                <button type="submit" class="checkout-btn">
+                    Confirmar Pagamento
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
