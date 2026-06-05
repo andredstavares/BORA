@@ -12,91 +12,73 @@
 
 <body>
 
-    <main class="login-page">
+    <main class="login-page min-vh-100 position-relative overflow-hidden bg-white-beige">
 
-        <!-- Imagem de fundo (só aparece no desktop) -->
-        <img src="../BORA/assets/images/banners/Fundo Log in.png" alt="Fundo" class="login-bg">
+        <img src="../BORA/assets/images/banners/Fundo Log in.png" alt="Fundo" class="login-bg position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
 
-        <!-- Caixa de Login -->
-        <section class="login-box">
+        <section class="login-box min-vh-100 mx-auto position-relative bg-white-beige px-3">
 
-            <!-- Logótipo -->
-            <img src="../BORA/assets/images/icons/Google__G__logo.svg" alt="Logótipo Bora" class="login-logo">
+            <img src="../BORA/assets/images/icons/LogoCharcoal.svg" alt="Logótipo Bora" class="login-logo d-block mx-auto">
 
-            <!-- Separadores -->
             <div class="login-tabs d-flex justify-content-center gap-4">
-                <a href="#" class="active">INICIAR SESSÃO</a>
-                <a href="#">CRIAR CONTA</a>
+                <a href="#" class="active text-charcoal text-decoration-none fw-bold">
+                    INICIAR SESSÃO
+                </a>
+
+                <a href="#" class="text-charcoal text-decoration-none fw-bold">
+                    CRIAR CONTA
+                </a>
             </div>
 
-            <!-- Formulário -->
-            <form class="login-form">
+            <form class="login-form mx-auto">
 
-                <div class="mb-3">
-                    <input
-                        type="email"
-                        class="form-control"
-                        placeholder="E-mail *"
-                        required>
-                </div>
+                <input type="email"
+                       class="form-control rounded-0 bg-transparent mb-3"
+                       placeholder="E-mail *"
+                       required>
 
-                <div class="mb-1">
-                    <input
-                        type="password"
-                        class="form-control"
-                        placeholder="Password *"
-                        required>
-                </div>
+                <input type="password"
+                       class="form-control rounded-0 bg-transparent mb-1"
+                       placeholder="Password *"
+                       required>
 
-                <a href="#" class="forgot-password">
+                <a href="#" class="forgot-password d-inline-block text-charcoal">
                     Esqueceu-se da password?
                 </a>
 
                 <div class="form-check my-3">
-                    <input
-                        class="form-check-input"
-                        type="checkbox"
-                        id="remember">
+                    <input class="form-check-input rounded-0"
+                           type="checkbox"
+                           id="remember">
 
-                    <label
-                        class="form-check-label"
-                        for="remember">
-
+                    <label class="form-check-label" for="remember">
                         Memorizar escolha
-
                     </label>
                 </div>
 
-                <button
-                    type="submit"
-                    class="btn login-btn w-100">
-
+                <button type="submit"
+                        class="btn login-btn w-100 rounded-0 border-0">
                     Entrar
-
                 </button>
 
                 <p class="text-center my-3">
                     OU
                 </p>
 
-                <button
-                  type="button"
-                  class="social-btn w-100 mb-3">
+                <button type="button"
+                        class="social-btn w-100 mb-3 d-flex align-items-center justify-content-center">
+                    <img src="../BORA/assets/images/icons/Apple_logo_black.svg" alt="Apple" class="social-icon">
 
-                  <img src="../BORA/assets/images/icons/Apple_logo_black.svg" alt="Apple " class="social-icon">
-
-                  Continuar com Apple
-
+                    Continuar com Apple
                 </button>
 
-                <button
-                  type="button"
-                  class="social-btn w-100">
+                <button type="button"
+                        class="social-btn w-100 d-flex align-items-center justify-content-center">
+                    <img src="../BORA/assets/images/icons/Google__G__logo.svg"
+                         alt="Google"
+                         class="social-icon">
 
-                  <img src="../BORA/assets/images/icons/Google__G__logo.svg" alt="Google" class="social-icon">
-
-                  Continuar com Google
-
+                    Continuar com Google
                 </button>
 
             </form>
